@@ -1,9 +1,11 @@
 :root {
-    --bg-khung: #FFFDE7;
-    --vien-khung: #9E9E9E;
-    --bg-tieu-de: #FFD9E6;
-    --mau-do: #D40000;
-    --mau-xanh: #0033CC;
+    --page-bg: #ffffff;
+    --card-bg: #FFFDE7;
+    --card-border: #9E9E9E;
+    --title-bg: #FFD9E6;
+    --color-red: #D40000;
+    --color-blue: #0033CC;
+    --spacing-rhythm: 16px;
 }
 
 * {
@@ -13,48 +15,86 @@
 body {
     margin: 0;
     min-height: 100vh;
+    background-color: var(--page-bg);
     display: flex;
     justify-content: center;
     align-items: center;
     padding: 16px;
+    font-family: "Times New Roman", Times, serif;
 }
 
-.khung-tho {
+main {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.poem-card {
     width: 640px;
     max-width: 100%;
-    background-color: var(--bg-khung);
-    border: 1px solid var(--vien-khung);
+    background-color: var(--card-bg);
+    border: 1px solid var(--card-border);
     padding: 24px;
     text-align: center;
 }
 
-.khung-tho h1 {
-    color: var(--mau-do);
-    background-color: var(--bg-tieu-de);
+.poem-card h1 {
+    color: var(--color-red);
+    background-color: var(--title-bg);
     font-size: 26px;
     font-weight: bold;
     text-transform: uppercase;
     padding: 6px 0;
-    margin: 0 0 20px;
+    margin: 0 0 var(--spacing-rhythm);
 }
 
-.kho {
+.stanza {
     font-style: italic;
     line-height: 1.7;
     margin: 0;
 }
 
-.xanh {
-    color: var(--mau-xanh);
+.stanza-blue {
+    color: var(--color-blue);
 }
 
-.do {
-    color: var(--mau-do);
+.stanza-red {
+    color: var(--color-red);
 }
 
-.khung-tho hr {
+.poem-card hr {
     width: 55%;
     border: none;
-    border-top: 1px solid var(--mau-xanh);
-    margin: 18px auto;
+    border-top: 1px solid var(--color-blue);
+    margin: var(--spacing-rhythm) auto;
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 12px;
+    }
+
+    .poem-card {
+        padding: 16px;
+    }
+
+    .poem-card h1 {
+        font-size: 22px;
+    }
+
+    .stanza {
+        font-size: 15px;
+        line-height: 1.6;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --page-bg: #121212;
+        --card-bg: #1f1e18;
+        --card-border: #555555;
+        --title-bg: #4a2030;
+        --color-red: #ff6b6b;
+        --color-blue: #82b1ff;
+    }
 }
