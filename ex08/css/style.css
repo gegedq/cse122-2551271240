@@ -1,3 +1,16 @@
+:root {
+    --primary: #1668C1;
+    --primary-dark: #0e4a8c;
+    --sidebar-bg: #f4f8fc;
+    --sidebar-border: #d9e6f2;
+    --page-bg: #ffffff;
+    --text-main: #222222;
+    --text-body: #333333;
+    --text-muted: #666666;
+    --border-soft: #eeeeee;
+    --text-light: #ffffff;
+}
+
 * {
     box-sizing: border-box;
 }
@@ -9,118 +22,211 @@ html {
 body {
     margin: 0;
     font-family: Arial, Helvetica, sans-serif;
-    background-color: #ffffff;
-    color: #222222;
+    background-color: var(--page-bg);
+    color: var(--text-main);
 }
 
-.tieu-de-trang {
+.skip-link {
+    position: absolute;
+    left: -9999px;
+    top: 8px;
+    background: var(--primary);
+    color: var(--text-light);
+    padding: 8px 14px;
+    border-radius: 4px;
+    text-decoration: none;
+    z-index: 100;
+}
+
+.skip-link:focus {
+    left: 12px;
+}
+
+.site-header {
     padding: 14px 20px;
-    border-bottom: 2px solid #1668C1;
+    border-bottom: 2px solid var(--primary);
 }
 
-.tieu-de-trang h1 {
+.site-header h1 {
     margin: 0;
-    color: #1668C1;
+    color: var(--primary);
     font-size: 24px;
 }
 
-.bo-cuc {
+.portal-layout {
     display: grid;
     grid-template-columns: 210px 1fr;
-    min-height: calc(100vh - 60px);
+    min-height: calc(100vh - 108px);
 }
 
-.menu-trai {
-    background-color: #f4f8fc;
-    border-right: 1px solid #d9e6f2;
+.sidebar-nav {
+    background-color: var(--sidebar-bg);
+    border-right: 1px solid var(--sidebar-border);
     padding: 16px;
 }
 
-.menu-trai h2 {
+.sidebar-nav h2 {
     margin: 0 0 12px;
     font-size: 13px;
-    color: #666666;
+    color: var(--text-muted);
     letter-spacing: 0.5px;
 }
 
-.menu-trai ul {
+.sidebar-nav ul {
     list-style: none;
     margin: 0;
     padding: 0;
 }
 
-.menu-trai li {
+.sidebar-nav li {
     margin-bottom: 10px;
 }
 
-.menu-trai a {
-    color: #1668C1;
+.sidebar-nav a {
+    color: var(--primary);
     text-decoration: none;
     font-size: 14px;
     font-weight: 500;
+    display: block;
+    padding: 4px 6px;
+    border-radius: 4px;
 }
 
-.menu-trai a:hover {
+.sidebar-nav a:hover,
+.sidebar-nav a:focus-visible {
     text-decoration: underline;
+    background-color: rgba(22, 104, 193, 0.1);
+    outline: none;
 }
 
-.noi-dung-chinh {
+.main-content {
     padding: 20px 28px;
 }
 
-.chuyen-muc {
+.category-section {
     margin-bottom: 28px;
+    scroll-margin-top: 16px;
 }
 
-.tieu-de-muc {
-    background-color: #1668C1;
-    color: #ffffff;
+.category-title {
+    background-color: var(--primary);
+    color: var(--text-light);
     font-size: 15px;
     margin: 0 0 14px;
     padding: 8px 14px;
     border-radius: 4px;
+    transition: background-color 0.2s ease;
 }
 
-.bai-viet {
+.category-section:target .category-title {
+    background-color: var(--primary-dark);
+    box-shadow: 0 0 0 2px rgba(22, 104, 193, 0.35);
+}
+
+.post-item {
     display: grid;
     grid-template-columns: 1fr 140px;
     gap: 20px;
     align-items: start;
     padding: 12px 0;
-    border-bottom: 1px solid #eeeeee;
+    border-bottom: 1px solid var(--border-soft);
 }
 
-.bai-viet h3 {
+.post-item--text {
+    grid-template-columns: 1fr;
+}
+
+.post-item h3 {
     margin: 0 0 6px;
-    color: #1668C1;
+    color: var(--primary);
     font-size: 15px;
 }
 
-.bai-viet p {
+.post-item p {
     margin: 0;
-    font-size: 13.5px;
+    font-size: 14px;
     line-height: 1.6;
-    color: #333333;
+    color: var(--text-body);
 }
 
-.bai-viet img {
+.post-item img {
     width: 140px;
     height: auto;
     border-radius: 4px;
     display: block;
 }
 
-.ve-dau {
+.back-to-top {
     text-align: right;
     margin-top: 8px;
 }
 
-.ve-dau a {
-    color: #1668C1;
+.back-to-top a {
+    color: var(--primary);
     font-size: 13px;
     text-decoration: none;
 }
 
-.ve-dau a:hover {
+.back-to-top a:hover,
+.back-to-top a:focus-visible {
     text-decoration: underline;
+}
+
+.site-footer {
+    border-top: 1px solid var(--sidebar-border);
+    padding: 14px 20px;
+    text-align: center;
+    font-size: 13px;
+    color: var(--text-muted);
+    background-color: var(--sidebar-bg);
+}
+
+@media (max-width: 768px) {
+    .portal-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .sidebar-nav {
+        border-right: none;
+        border-bottom: 1px solid var(--sidebar-border);
+    }
+
+    .sidebar-nav ul {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px 12px;
+    }
+
+    .sidebar-nav li {
+        margin-bottom: 0;
+    }
+
+    .main-content {
+        padding: 16px;
+    }
+
+    .post-item {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .post-item img {
+        width: 100%;
+        max-width: 240px;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --primary: #60a5fa;
+        --primary-dark: #3b82f6;
+        --sidebar-bg: #1e293b;
+        --sidebar-border: #334155;
+        --page-bg: #0f172a;
+        --text-main: #f1f5f9;
+        --text-body: #cbd5e1;
+        --text-muted: #94a3b8;
+        --border-soft: #1e293b;
+        --text-light: #0f172a;
+    }
 }

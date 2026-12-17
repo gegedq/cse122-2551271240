@@ -3,16 +3,19 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Cổng thông tin chuyên mục Ai? Cái gì? Ở đâu? với các chủ đề Tình yêu, Sức khỏe, Du lịch, Ẩm thực và Âm nhạc.">
     <title>Ai? Cái gì? Ở đâu? ...</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body id="top">
-    <header class="tieu-de-trang">
+    <a class="skip-link" href="#main-content">Bỏ qua menu</a>
+
+    <header class="site-header">
         <h1>Ai? Cái gì? Ở đâu? ...</h1>
     </header>
 
-    <div class="bo-cuc">
-        <nav class="menu-trai">
+    <div class="portal-layout">
+        <nav class="sidebar-nav" aria-label="Danh mục chuyên đề">
             <h2>CHUYÊN MỤC</h2>
             <ul>
                 <li><a href="#tinh-yeu">Tình yêu và gia đình</a></li>
@@ -23,84 +26,101 @@
             </ul>
         </nav>
 
-        <main class="noi-dung-chinh">
-            <section id="tinh-yeu" class="chuyen-muc">
-                <h2 class="tieu-de-muc">Tình yêu và gia đình</h2>
-                <article class="bai-viet">
-                    <div class="chu-bai">
+        <main id="main-content" class="main-content">
+            <section id="tinh-yeu" class="category-section">
+                <h2 class="category-title">Tình yêu và gia đình</h2>
+                <article class="post-item">
+                    <div class="post-body">
                         <h3>Trầu cau</h3>
                         <p>Tình yêu là gì? Là ta yêu một người mỗi ngày trong một năm. Mỗi năm trong một đời người...</p>
                     </div>
-                    <img src="images/traucau.jpg" alt="Trầu cau">
+                    <img src="images/traucau.jpg" alt="Hình minh họa miếng trầu cánh phượng và quả cau truyền thống" width="90" height="90">
                 </article>
-                <article class="bai-viet">
-                    <div class="chu-bai">
+                <article class="post-item">
+                    <div class="post-body">
                         <h3>Xây dựng hạnh phúc gia đình qua những bữa cơm hàng ngày</h3>
                         <p>Nói đến hạnh phúc gia đình chúng ta thường mô tả bằng những từ thật đẹp đẽ và được thể hiện qua những giá trị đạo đức đáng trân trọng...</p>
                     </div>
-                    <img src="images/comtrua.jpg" alt="Bữa cơm gia đình">
+                    <img src="images/comtrua.jpg" alt="Mâm cơm gia đình Việt Nam ấm cúng với nhiều món ăn truyền thống" width="90" height="90">
                 </article>
-                <div class="ve-dau">
+                <div class="back-to-top">
                     <a href="#top">Về đầu trang</a>
                 </div>
             </section>
 
-            <section id="suc-khoe" class="chuyen-muc">
-                <h2 class="tieu-de-muc">Sức khỏe</h2>
-                <article class="bai-viet">
-                    <div class="chu-bai">
+            <section id="suc-khoe" class="category-section">
+                <h2 class="category-title">Sức khỏe</h2>
+                <article class="post-item">
+                    <div class="post-body">
                         <h3>10 lời khuyên trong dinh dưỡng</h3>
                         <p>Cơ thể chúng ta cần nhiều chất dinh dưỡng từ nhiều nguồn lương thực khác nhau...</p>
                     </div>
-                    <img src="images/Suc_khoe_03.jpg" alt="Dinh dưỡng">
+                    <img src="images/Suc_khoe_03.jpg" alt="Thực phẩm lành mạnh giàu dinh dưỡng cho sức khỏe hằng ngày" width="90" height="77">
                 </article>
-                <article class="bai-viet">
-                    <div class="chu-bai">
+                <article class="post-item">
+                    <div class="post-body">
                         <h3>Làm sao để bỏ thuốc lá?</h3>
                         <p>Sức khoẻ của chính bạn. Không hút thuốc lá tức là giảm thiểu đáng kể rủi ro mắc các loại bệnh ung thư...</p>
                     </div>
-                    <img src="images/nosmoke.jpg" alt="Bỏ thuốc lá">
+                    <img src="images/nosmoke.jpg" alt="Biểu tượng cấm hút thuốc lá bảo vệ sức khỏe cộng đồng" width="90" height="90">
                 </article>
-                <div class="ve-dau">
+                <div class="back-to-top">
                     <a href="#top">Về đầu trang</a>
                 </div>
             </section>
 
-            <section id="am-thuc" class="chuyen-muc">
-                <h2 class="tieu-de-muc">Ẩm thực</h2>
-                <article class="bai-viet">
-                    <div class="chu-bai">
+            <section id="du-lich" class="category-section">
+                <h2 class="category-title">Du lịch</h2>
+                <article class="post-item post-item--text">
+                    <div class="post-body">
+                        <h3>Du lịch khắp mọi miền đất nước</h3>
+                        <p>Khám phá vẻ đẹp thiên nhiên Việt Nam từ vịnh biển Hạ Long kỳ vĩ, phố cổ Hội An trầm mặc đến miệt vườn sông nước miền Tây trù phú.</p>
+                    </div>
+                </article>
+                <div class="back-to-top">
+                    <a href="#top">Về đầu trang</a>
+                </div>
+            </section>
+
+            <section id="am-thuc" class="category-section">
+                <h2 class="category-title">Ẩm thực</h2>
+                <article class="post-item">
+                    <div class="post-body">
                         <h3>Các món ăn dân dã</h3>
                         <p>Các món ăn mới trong tuần &middot; Chuyên mục dạy nấu ăn &middot; Món ngon Hà Nội &middot; Các món ăn dân dã ở miền Tây.</p>
                     </div>
-                    <img src="images/Am_thuc.jpg" alt="Các món ăn dân dã">
+                    <img src="images/Am_thuc.jpg" alt="Các món ăn dân dã đặc sắc của ẩm thực ba miền Việt Nam" width="120" height="120">
                 </article>
-                <div class="ve-dau">
+                <div class="back-to-top">
                     <a href="#top">Về đầu trang</a>
                 </div>
             </section>
 
-            <section id="am-nhac" class="chuyen-muc">
-                <h2 class="tieu-de-muc">Âm nhạc</h2>
-                <article class="bai-viet">
-                    <div class="chu-bai">
+            <section id="am-nhac" class="category-section">
+                <h2 class="category-title">Âm nhạc</h2>
+                <article class="post-item">
+                    <div class="post-body">
                         <h3>Nhạc thiếu nhi</h3>
                         <p>Nắng sân trường &middot; Mẹ yêu không nào &middot; Ba bà đi bán lợn con.</p>
                     </div>
-                    <img src="images/nhac_thieu_nhi.jpg" alt="Nhạc thiếu nhi">
+                    <img src="images/nhac_thieu_nhi.jpg" alt="Minh họa các ca khúc nhạc thiếu nhi vui tươi" width="118" height="63">
                 </article>
-                <article class="bai-viet">
-                    <div class="chu-bai">
+                <article class="post-item">
+                    <div class="post-body">
                         <h3>Dân ca</h3>
                         <p>Bèo dạt mây trôi &middot; Mười thương &middot; Lý cây bông.</p>
                     </div>
-                    <img src="images/Nhac_dan_ca.jpg" alt="Dân ca">
+                    <img src="images/Nhac_dan_ca.jpg" alt="Hình ảnh nhạc cụ và làn điệu dân ca truyền thống Việt Nam" width="82" height="82">
                 </article>
-                <div class="ve-dau">
+                <div class="back-to-top">
                     <a href="#top">Về đầu trang</a>
                 </div>
             </section>
         </main>
     </div>
+
+    <footer class="site-footer">
+        &copy; 2026 Cổng thông tin “Ai? Cái gì? Ở đâu?” &middot; Bài thực hành 08 - CSE122.
+    </footer>
 </body>
 </html>
