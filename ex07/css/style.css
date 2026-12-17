@@ -1,3 +1,13 @@
+:root {
+    --brand-red: #C8102E;
+    --brand-pink: #FBE3E8;
+    --page-bg: #f4f4f4;
+    --surface: #FFFFFF;
+    --divider: #e0e0e0;
+    --text-main: #222222;
+    --text-muted: #555555;
+}
+
 * {
     box-sizing: border-box;
 }
@@ -5,72 +15,108 @@
 body {
     margin: 0;
     padding: 24px;
-    background-color: #f4f4f4;
+    background-color: var(--page-bg);
     font-family: Arial, Helvetica, sans-serif;
     display: flex;
     justify-content: center;
 }
 
-.khung-km {
+main {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.promo-card {
     width: 100%;
     max-width: 860px;
-    background-color: #FFFFFF;
+    background-color: var(--surface);
     box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
 }
 
-header {
-    background-color: #C8102E;
-    color: #FFFFFF;
+.promo-header {
+    background-color: var(--brand-red);
+    color: var(--surface);
     padding: 14px;
     text-align: center;
 }
 
-header h1 {
+.promo-header h1 {
     margin: 0;
     font-size: 24px;
 }
 
-.dai-phu {
-    background-color: #FBE3E8;
-    color: #C8102E;
+.promo-subtitle {
+    background-color: var(--brand-pink);
+    color: var(--brand-red);
     font-weight: 700;
-    padding: 7px;
+    padding: 8px;
     text-align: center;
     font-size: 16px;
 }
 
-.noi-dung {
+.promo-content {
     display: grid;
     grid-template-columns: 1fr 1px 1fr;
     gap: 20px;
     padding: 20px;
 }
 
-.vach-ngan {
-    background-color: #e0e0e0;
+.divider {
+    background-color: var(--divider);
 }
 
-.anh-san-pham {
+.product-image {
     float: right;
-    width: 170px;
+    width: 140px;
     max-width: 45%;
+    height: auto;
     margin: 0 0 10px 14px;
 }
 
 h2 {
-    color: #C8102E;
-    font-size: 15px;
+    color: var(--brand-red);
+    font-size: 16px;
     margin: 0 0 8px;
 }
 
 ul {
     margin: 0 0 16px;
     padding-left: 20px;
-    line-height: 1.6;
-    font-size: 14px;
-    color: #222222;
+    line-height: 1.7;
+    font-size: 15px;
+    color: var(--text-main);
 }
 
 li {
     margin-bottom: 6px;
+}
+
+.promo-footer {
+    border-top: 1px solid var(--divider);
+    padding: 12px 20px;
+    text-align: center;
+    font-size: 13px;
+    color: var(--text-muted);
+    background-color: #fafafa;
+}
+
+@media (max-width: 700px) {
+    body {
+        padding: 12px;
+    }
+
+    .promo-content {
+        grid-template-columns: 1fr;
+        gap: 16px;
+        padding: 16px;
+    }
+
+    .divider {
+        display: none;
+    }
+
+    .promo-header h1 {
+        font-size: 20px;
+    }
 }
