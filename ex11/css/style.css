@@ -1,56 +1,90 @@
+:root {
+    --page-bg: #0f172a;
+    --card-bg: #1e293b;
+    --text-main: #e2e8f0;
+    --text-heading: #ffffff;
+    --text-muted: #94a3b8;
+}
+
 * {
-  box-sizing: border-box;
+    box-sizing: border-box;
 }
 
 body {
-  margin: 0;
-  padding: 36px 16px;
-  background-color: #0f172a;
-  color: #e2e8f0;
-  font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 36px 16px;
+    background-color: var(--page-bg);
+    color: var(--text-main);
+    font-family: Arial, Helvetica, sans-serif;
 }
 
-.thu-vien {
-  max-width: 1000px;
-  margin: 0 auto;
+.gallery {
+    max-width: 1000px;
+    margin: 0 auto;
 }
 
-.thu-vien h1 {
-  margin: 0 0 8px 0;
-  text-align: center;
-  font-size: 28px;
-  color: #ffffff;
+.gallery-header h1 {
+    margin: 0 0 8px 0;
+    text-align: center;
+    font-size: 28px;
+    color: var(--text-heading);
 }
 
-.mo-ta {
-  margin: 0 0 28px 0;
-  text-align: center;
-  color: #94a3b8;
-  font-size: 15px;
+.gallery-description {
+    margin: 0 0 28px 0;
+    text-align: center;
+    color: var(--text-muted);
+    font-size: 15px;
 }
 
-.luoi-anh {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 18px;
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
 }
 
 figure {
-  margin: 0;
-  background-color: #1e293b;
-  border-radius: 10px;
-  overflow: hidden;
+    margin: 0;
+    background-color: var(--card-bg);
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+figure:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.35);
 }
 
 figure img {
-  width: 100%;
-  height: 170px;
-  object-fit: cover;
-  display: block;
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    display: block;
 }
 
 figcaption {
-  padding: 12px 14px;
-  font-size: 14px;
-  color: #e2e8f0;
+    padding: 12px 14px;
+    font-size: 14px;
+    color: var(--text-main);
+}
+
+@media (max-width: 768px) {
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 24px 12px;
+    }
+
+    .gallery-header h1 {
+        font-size: 22px;
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
 }
