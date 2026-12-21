@@ -116,3 +116,23 @@ body {
 .nut-bang {
     background-color: var(--btn-eq);
 }
+
+.nut:active {
+    transform: scale(0.96);
+}
+
+.nut-so:hover {
+    background-color: var(--btn-num-hover);
+}
+
+.nut-toan:hover {
+    background-color: var(--btn-op-hover);
+}
+
+.nut-xoa:hover {
+    background-color: var(--btn-clear-hover);
+}
+
+.nut-bang:hover {
+    background-color: var(--btn-eq-hover);
+}
