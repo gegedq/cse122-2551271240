@@ -1,0 +1,16 @@
+:root {
+    --page-bg: #1e293b;
+    --shell-bg: #111827;
+    --screen-bg: #022c22;
+    --screen-text: #4ade80;
+    --screen-sub: #86efac;
+    --btn-num: #25313f;
+    --btn-num-hover: #334155;
+    --btn-op: #0d6efd;
+    --btn-op-hover: #0b5ed7;
+    --btn-clear: #dc2626;
+    --btn-clear-hover: #b91c1c;
+    --btn-eq: #16a34a;
+    --btn-eq-hover: #15803d;
+    --text-light: #ffffff;
+}
