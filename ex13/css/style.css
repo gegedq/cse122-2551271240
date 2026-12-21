@@ -32,3 +32,12 @@ body {
     white-space: nowrap;
     border: 0;
 }
+
+.khung-dong-ho {
+    width: 100%;
+    max-width: 440px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    align-items: center;
+}
