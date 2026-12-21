@@ -146,21 +146,16 @@ body {
     transition: background-color 0.2s ease;
 }
 
+.nut-in:hover,
+.nut-in:focus-visible {
+    background-color: var(--color-blue-hover);
+}
+
 .thong-bao-loi {
     margin: 10px 0 0;
     min-height: 18px;
     font-size: 13px;
     color: var(--color-red);
-}
-
-.nut-in:hover {
-    background-color: var(--color-blue-hover);
-}
-
-.nut-in:focus-visible {
-    background-color: var(--color-blue-hover);
-    outline: 2px solid var(--color-blue);
-    outline-offset: 2px;
 }
 
 @media (max-width: 480px) {
@@ -174,6 +169,16 @@ body {
 
     .nhom-o input {
         width: 60px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
     }
 }
 
