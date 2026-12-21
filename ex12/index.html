@@ -14,16 +14,16 @@
             <h1 class="sr-only">Ứng dụng In lịch tờ theo Ngày – Tháng – Năm</h1>
         </header>
 
-        <section class="to-lich" id="ket-qua">
+        <section class="to-lich" id="ket-qua" aria-live="polite" aria-label="Tờ lịch hiển thị">
             <div class="nam" id="hien-nam">2026</div>
             <div class="thang" id="hien-thang">Tháng 12</div>
             <div class="ngay" id="hien-ngay">24</div>
             <div class="thu" id="hien-thu">Thứ Năm</div>
         </section>
 
-        <p class="chao" id="loi-chao">Chào buổi sáng!</p>
+        <p class="chao" id="loi-chao" aria-live="polite">Chào buổi sáng!</p>
 
-        <form id="form-lich" class="form-lich">
+        <form id="form-lich" class="form-lich" aria-label="Chọn ngày tháng năm">
             <div class="nhom-o">
                 <label for="nhap-ngay">Ngày</label>
                 <input type="number" id="nhap-ngay" name="ngay" min="1" max="31" value="24" required>
@@ -38,7 +38,7 @@
             </div>
             <button type="submit" class="nut-in">In lịch</button>
         </form>
-        <p class="thong-bao-loi" id="thong-bao-loi"></p>
+        <p class="thong-bao-loi" id="thong-bao-loi" role="alert" aria-live="assertive"></p>
     </main>
 </body>
 </html>
