@@ -107,6 +107,11 @@ main {
     transition: background-color 0.2s ease;
 }
 
+.nut-them:hover,
+.nut-them:focus-visible {
+    background-color: var(--primary-hover);
+}
+
 .ds-viec {
     list-style: none;
     margin: 0;
@@ -177,25 +182,16 @@ main {
     transition: background-color 0.2s ease;
 }
 
+.nut-xoa:hover,
+.nut-xoa:focus-visible {
+    background-color: var(--danger-hover);
+}
+
 .chan-trang {
     padding: 14px 24px;
     font-size: 14px;
     color: #6b7280;
     background-color: #faf8ff;
-}
-
-.nut-them:hover {
-    background-color: var(--primary-hover);
-}
-
-.nut-xoa:hover {
-    background-color: var(--danger-hover);
-}
-
-.nut-them:focus-visible,
-.nut-xoa:focus-visible {
-    outline: 2px solid var(--primary);
-    outline-offset: 2px;
 }
 
 @media (max-width: 520px) {
@@ -217,6 +213,16 @@ main {
 
     .nut-them {
         width: 100%;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
     }
 }
 
