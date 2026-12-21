@@ -1,0 +1,13 @@
+:root {
+    --primary: #6d28d9;
+    --primary-hover: #5b21b6;
+    --page-bg: #f5f3ff;
+    --surface: #FFFFFF;
+    --border-dashed: #ede9fe;
+    --border-input: #d8b4fe;
+    --danger-bg: #fde2e2;
+    --danger-text: #b91c1c;
+    --danger-hover: #fecaca;
+    --text-main: #1f2937;
+    --text-done: #9ca3af;
+}
