@@ -96,3 +96,23 @@ body {
     cursor: pointer;
     transition: transform 0.1s ease, background-color 0.15s ease;
 }
+
+.nut-so {
+    background-color: var(--btn-num);
+}
+
+.nut-khong {
+    grid-column: span 2;
+}
+
+.nut-toan {
+    background-color: var(--btn-op);
+}
+
+.nut-xoa {
+    background-color: var(--btn-clear);
+}
+
+.nut-bang {
+    background-color: var(--btn-eq);
+}
