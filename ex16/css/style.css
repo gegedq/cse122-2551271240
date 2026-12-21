@@ -219,3 +219,34 @@ main {
         width: 100%;
     }
 }
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        color-scheme: dark;
+        --page-bg: #0f172a;
+        --surface: #1e293b;
+        --border-dashed: #334155;
+        --border-input: #475569;
+        --text-main: #e2e8f0;
+        --text-done: #94a3b8;
+        --danger-bg: #450a0a;
+        --danger-text: #fca5a5;
+        --danger-hover: #7f1d1d;
+    }
+
+    .dau-trang,
+    .nut-them,
+    .o-kiem {
+        color: #ffffff;
+    }
+
+    .thanh-nhap input {
+        background-color: #0f172a;
+        color: #f8fafc;
+    }
+
+    .chan-trang {
+        background-color: #162032;
+        color: #cbd5e1;
+    }
+}
