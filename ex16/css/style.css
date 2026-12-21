@@ -197,3 +197,25 @@ main {
     outline: 2px solid var(--primary);
     outline-offset: 2px;
 }
+
+@media (max-width: 520px) {
+    body {
+        padding: 16px 10px;
+    }
+
+    .dau-trang,
+    .thanh-nhap,
+    .ds-viec,
+    .chan-trang {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    .thanh-nhap {
+        flex-direction: column;
+    }
+
+    .nut-them {
+        width: 100%;
+    }
+}
