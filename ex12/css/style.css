@@ -156,3 +156,9 @@ body {
 .nut-in:hover {
     background-color: var(--color-blue-hover);
 }
+
+.nut-in:focus-visible {
+    background-color: var(--color-blue-hover);
+    outline: 2px solid var(--color-blue);
+    outline-offset: 2px;
+}
