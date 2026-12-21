@@ -59,3 +59,20 @@ body {
     height: 52px;
     width: auto;
 }
+
+.hop-chao {
+    width: 100%;
+    background-color: var(--greeting-bg);
+    border: 1px solid var(--border-soft);
+    border-radius: 10px;
+    padding: 18px 20px;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.hop-chao p {
+    margin: 0;
+    color: var(--greeting-color);
+    font-size: 30px;
+    font-weight: 700;
+}
