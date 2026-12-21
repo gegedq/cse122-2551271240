@@ -141,3 +141,18 @@ body {
     outline: 2px solid var(--screen-text);
     outline-offset: 2px;
 }
+
+@media (max-width: 360px) {
+    .may-tinh {
+        padding: 14px;
+    }
+
+    .nut {
+        padding: 13px 0;
+        font-size: 16px;
+    }
+
+    .ket-qua {
+        font-size: 28px;
+    }
+}
