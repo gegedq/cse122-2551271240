@@ -98,3 +98,18 @@ textarea:focus-visible {
     outline: 2px solid currentColor;
     outline-offset: 2px;
 }
+
+@media (max-width: 480px) {
+    .hop-dong-ho {
+        padding: 16px 10px;
+        gap: 4px;
+    }
+
+    .hop-dong-ho img {
+        height: 40px;
+    }
+
+    .hop-chao p {
+        font-size: 24px;
+    }
+}
