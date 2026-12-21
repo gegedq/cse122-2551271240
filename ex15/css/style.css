@@ -97,8 +97,21 @@ body {
     transition: transform 0.1s ease, background-color 0.15s ease;
 }
 
+.nut:active {
+    transform: scale(0.96);
+}
+
+.nut:focus-visible {
+    outline: 2px solid var(--screen-text);
+    outline-offset: 2px;
+}
+
 .nut-so {
     background-color: var(--btn-num);
+}
+
+.nut-so:hover {
+    background-color: var(--btn-num-hover);
 }
 
 .nut-khong {
@@ -109,37 +122,24 @@ body {
     background-color: var(--btn-op);
 }
 
-.nut-xoa {
-    background-color: var(--btn-clear);
-}
-
-.nut-bang {
-    background-color: var(--btn-eq);
-}
-
-.nut:active {
-    transform: scale(0.96);
-}
-
-.nut-so:hover {
-    background-color: var(--btn-num-hover);
-}
-
 .nut-toan:hover {
     background-color: var(--btn-op-hover);
+}
+
+.nut-xoa {
+    background-color: var(--btn-clear);
 }
 
 .nut-xoa:hover {
     background-color: var(--btn-clear-hover);
 }
 
-.nut-bang:hover {
-    background-color: var(--btn-eq-hover);
+.nut-bang {
+    background-color: var(--btn-eq);
 }
 
-.nut:focus-visible {
-    outline: 2px solid var(--screen-text);
-    outline-offset: 2px;
+.nut-bang:hover {
+    background-color: var(--btn-eq-hover);
 }
 
 @media (max-width: 360px) {
@@ -154,6 +154,16 @@ body {
 
     .ket-qua {
         font-size: 28px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
     }
 }
 
