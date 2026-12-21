@@ -91,3 +91,8 @@ body {
     line-height: 1.55;
     color: var(--text-main);
 }
+
+.the:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 20px rgba(46, 125, 50, 0.14);
+}
