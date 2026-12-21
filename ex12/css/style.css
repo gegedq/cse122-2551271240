@@ -162,3 +162,17 @@ body {
     outline: 2px solid var(--color-blue);
     outline-offset: 2px;
 }
+
+@media (max-width: 480px) {
+    .khung-bai {
+        padding: 18px 14px;
+    }
+
+    .form-lich {
+        gap: 8px;
+    }
+
+    .nhom-o input {
+        width: 60px;
+    }
+}
