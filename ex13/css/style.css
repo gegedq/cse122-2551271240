@@ -60,6 +60,19 @@ body {
     width: auto;
 }
 
+.hop-dong-ho img.hai-cham {
+    animation: blink 1s steps(2, start) infinite;
+}
+
+@keyframes blink {
+    0%, 49% {
+        opacity: 1;
+    }
+    50%, 100% {
+        opacity: 0.25;
+    }
+}
+
 .hop-chao {
     width: 100%;
     background-color: var(--greeting-bg);
@@ -77,28 +90,6 @@ body {
     font-weight: 700;
 }
 
-.hop-dong-ho img.hai-cham {
-    animation: blink 1s steps(2, start) infinite;
-}
-
-@keyframes blink {
-    0%, 49% {
-        opacity: 1;
-    }
-    50%, 100% {
-        opacity: 0.25;
-    }
-}
-
-a:focus-visible,
-button:focus-visible,
-input:focus-visible,
-select:focus-visible,
-textarea:focus-visible {
-    outline: 2px solid currentColor;
-    outline-offset: 2px;
-}
-
 @media (max-width: 480px) {
     .hop-dong-ho {
         padding: 16px 10px;
@@ -111,6 +102,25 @@ textarea:focus-visible {
 
     .hop-chao p {
         font-size: 24px;
+    }
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
     }
 }
 
