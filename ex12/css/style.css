@@ -1,0 +1,9 @@
+:root {
+    --color-red: #C62828;
+    --color-blue: #1565C0;
+    --color-blue-hover: #0d47a1;
+    --surface: #FFFFFF;
+    --card-bg: rgba(255, 255, 255, 0.94);
+    --border-light: #cccccc;
+    --text-main: #222222;
+}
