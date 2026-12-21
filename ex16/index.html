@@ -16,15 +16,15 @@
                 <p>Thêm việc mới, đánh dấu hoàn thành hoặc xoá — tất cả bằng JavaScript.</p>
             </header>
 
-            <form class="thanh-nhap" id="form-them">
+            <form class="thanh-nhap" id="form-them" aria-label="Thêm công việc mới">
                 <label for="o-nhap-viec" class="sr-only">Tên công việc mới</label>
                 <input type="text" id="o-nhap-viec" placeholder="Hoàn thành bài tập Lập trình Web" autocomplete="off">
                 <button type="submit" class="nut-them">Thêm</button>
             </form>
 
-            <ul class="ds-viec" id="ds-viec"></ul>
+            <ul class="ds-viec" id="ds-viec" aria-label="Danh sách công việc"></ul>
 
-            <footer class="chan-trang" id="chan-trang">
+            <footer class="chan-trang" id="chan-trang" aria-live="polite">
                 Còn 0 việc chưa hoàn thành
             </footer>
         </article>
