@@ -183,3 +183,11 @@ main {
     color: #6b7280;
     background-color: #faf8ff;
 }
+
+.nut-them:hover {
+    background-color: var(--primary-hover);
+}
+
+.nut-xoa:hover {
+    background-color: var(--danger-hover);
+}
