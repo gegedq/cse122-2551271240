@@ -41,3 +41,21 @@ body {
     gap: 16px;
     align-items: center;
 }
+
+.hop-dong-ho {
+    width: 100%;
+    background-color: var(--clock-bg);
+    border-radius: 12px;
+    padding: 22px 18px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.28);
+}
+
+.hop-dong-ho img {
+    display: block;
+    height: 52px;
+    width: auto;
+}
