@@ -55,4 +55,6 @@ document.addEventListener("DOMContentLoaded", () => {
             moTa: "Hệ thống hang động kỳ vĩ, Di sản thiên nhiên thế giới."
         }
     ];
+
+    const luoi = document.getElementById("luoi-ky-quan");
 });
