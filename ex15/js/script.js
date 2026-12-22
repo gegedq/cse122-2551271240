@@ -121,4 +121,41 @@ document.addEventListener("DOMContentLoaded", () => {
             vuaTinhXong = true;
         }
     }
+
+    banPhim.addEventListener("click", (event) => {
+        const nut = event.target.closest("button");
+        if (!nut) return;
+
+        const action = nut.dataset.action;
+        const value = nut.dataset.value;
+
+        if (action === "clear") {
+            xoaHet();
+        } else if (action === "equals") {
+            tinhKetQua();
+        } else if (value) {
+            xuLyNhap(value);
+        }
+    });
+
+    document.addEventListener("keydown", (event) => {
+        const keyMap = {
+            "*": "×",
+            "/": "÷",
+            "-": "−"
+        };
+        if (/^[0-9.+%()]$/.test(event.key)) {
+            xuLyNhap(event.key);
+        } else if (keyMap[event.key]) {
+            xuLyNhap(keyMap[event.key]);
+        } else if (event.key === "Enter" || event.key === "=") {
+            event.preventDefault();
+            tinhKetQua();
+        } else if (event.key === "Escape" || event.key.toLowerCase() === "c") {
+            xoaHet();
+        } else if (event.key === "Backspace") {
+            bieuThuc = bieuThuc.trimEnd().slice(0, -1).trimEnd();
+            capNhatManHinh();
+        }
+    });
 });
