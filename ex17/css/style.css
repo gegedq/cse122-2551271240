@@ -126,6 +126,10 @@ main {
     transition: background-color 0.2s ease;
 }
 
+.nut-dk:hover {
+    background-color: var(--primary-hover);
+}
+
 .ket-qua-chung {
     margin-top: 14px;
     font-size: 14.5px;
