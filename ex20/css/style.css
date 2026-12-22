@@ -95,3 +95,62 @@ body {
     cursor: pointer;
     transition: background-color 0.2s ease, transform 0.15s ease;
 }
+
+.thanh-nut button.active {
+    background-color: var(--active-blue);
+    border-color: var(--active-blue);
+}
+
+/* 13 CSS3 & SVG Effects */
+.fx-gray {
+    filter: grayscale(1);
+}
+
+.fx-xray {
+    filter: grayscale(1) invert(1) contrast(1.4);
+}
+
+.fx-invert {
+    filter: invert(1);
+}
+
+.fx-fliph {
+    transform: scaleX(-1);
+}
+
+.fx-flipv {
+    transform: scaleY(-1);
+}
+
+.fx-glow {
+    filter: brightness(1.25) drop-shadow(0 0 18px rgba(255, 215, 0, 0.9));
+}
+
+.fx-shadow {
+    box-shadow: 10px 10px 18px rgba(0, 0, 0, 0.75);
+}
+
+.fx-bold-shadow {
+    box-shadow: 16px 16px 0 rgba(13, 110, 253, 0.85);
+}
+
+.fx-dropshadow {
+    filter: drop-shadow(8px 10px 12px rgba(255, 105, 180, 0.75));
+}
+
+.fx-blur {
+    filter: blur(4px);
+}
+
+.fx-wave {
+    filter: url(#song);
+}
+
+.fx-mask {
+    -webkit-mask-image: radial-gradient(circle, #000 48%, transparent 74%);
+    mask-image: radial-gradient(circle, #000 48%, transparent 74%);
+}
+
+.fx-alpha {
+    opacity: 0.45;
+}
