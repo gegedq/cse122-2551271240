@@ -17,3 +17,17 @@ body {
     background-color: #f4f4f4;
     color: var(--text-main);
 }
+
+.luoi-cong-thong-tin {
+    min-height: 100vh;
+    max-width: 1200px;
+    margin: 0 auto;
+    background-color: var(--surface);
+    display: grid;
+    grid-template-columns: 200px 1fr 200px;
+    grid-template-rows: auto 1fr;
+    grid-template-areas:
+        "banner banner banner"
+        "menu main qc";
+    box-shadow: 0 0 24px rgba(0, 0, 0, 0.1);
+}
