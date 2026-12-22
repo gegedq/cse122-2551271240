@@ -18,3 +18,12 @@ body {
     color: var(--text-main);
     font-family: Arial, Helvetica, sans-serif;
 }
+
+.khung-bai {
+    max-width: 860px;
+    margin: 0 auto;
+    background-color: var(--surface);
+    padding: 28px 32px;
+    border-radius: 10px;
+    box-shadow: 0 10px 26px rgba(0, 0, 0, 0.08);
+}
