@@ -88,4 +88,37 @@ document.addEventListener("DOMContentLoaded", () => {
         }
         return Math.round(result * 1e10) / 1e10;
     }
+
+    function xuLyNhap(giaTri) {
+        const laToanTu = ["+", "−", "×", "÷", "%"].includes(giaTri);
+
+        if (vuaTinhXong) {
+            if (!laToanTu) {
+                bieuThuc = "";
+            }
+            vuaTinhXong = false;
+        }
+
+        bieuThuc += laToanTu ? ` ${giaTri} ` : giaTri;
+        capNhatManHinh();
+    }
+
+    function xoaHet() {
+        bieuThuc = "";
+        vuaTinhXong = false;
+        capNhatManHinh("0");
+    }
+
+    function tinhKetQua() {
+        if (!bieuThuc.trim()) return;
+        try {
+            const kq = tinhBieuThucAnToan(bieuThuc);
+            capNhatManHinh(String(kq));
+            bieuThuc = String(kq);
+            vuaTinhXong = true;
+        } catch (err) {
+            capNhatManHinh("Lỗi");
+            vuaTinhXong = true;
+        }
+    }
 });
