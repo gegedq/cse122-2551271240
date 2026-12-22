@@ -96,6 +96,11 @@ body {
     transition: background-color 0.2s ease, transform 0.15s ease;
 }
 
+.thanh-nut button:hover {
+    background-color: var(--btn-hover);
+    transform: translateY(-1px);
+}
+
 .thanh-nut button.active {
     background-color: var(--active-blue);
     border-color: var(--active-blue);
