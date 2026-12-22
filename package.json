@@ -1,0 +1,11 @@
+{
+  "name": "cse122-2551271240",
+  "version": "1.0.0",
+  "description": "Bài tập thực hành môn CSE122 - Phát triển ứng dụng Web cơ bản (HTML5, CSS3, JavaScript, Bootstrap 6)",
+  "private": true,
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "author": "Nguyễn Đình Vũ (2551271240)",
+  "license": "MIT"
+}
