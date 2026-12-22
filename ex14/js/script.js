@@ -57,4 +57,22 @@ document.addEventListener("DOMContentLoaded", () => {
     ];
 
     const luoi = document.getElementById("luoi-ky-quan");
+
+    danhSachKyQuan.forEach((kyQuan) => {
+        const card = document.createElement("article");
+        card.className = "the";
+
+        const img = document.createElement("img");
+        img.src = kyQuan.anh;
+        img.alt = kyQuan.alt;
+        img.width = kyQuan.width;
+        img.height = kyQuan.height;
+        img.loading = "lazy";
+
+        const noiDung = document.createElement("div");
+        noiDung.className = "the-noi-dung";
+
+        const tieuDe = document.createElement("h2");
+        tieuDe.textContent = `${kyQuan.soThuTu}. ${kyQuan.ten}`;
+    });
 });
