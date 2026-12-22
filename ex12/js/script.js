@@ -47,4 +47,19 @@ document.addEventListener("DOMContentLoaded", () => {
         hienNgay.textContent = String(ngay);
         hienThu.textContent = vietHoaChuDau(dinhDangThu.format(dateObj));
     }
+
+    formLich.addEventListener("submit", (event) => {
+        event.preventDefault();
+        const ngay = parseInt(nhapNgay.value, 10);
+        const thang = parseInt(nhapThang.value, 10);
+        const nam = parseInt(nhapNam.value, 10);
+        hienThiLich(ngay, thang, nam);
+    });
+
+    capNhatLoiChao();
+    hienThiLich(
+        parseInt(nhapNgay.value, 10),
+        parseInt(nhapThang.value, 10),
+        parseInt(nhapNam.value, 10)
+    );
 });
