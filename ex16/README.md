@@ -27,3 +27,6 @@ ex16/
 | Giao diện Desktop (1280px) | Mở qua Live Server | Bố cục, màu sắc và ảnh hiển thị khớp đặc tả, 0 lỗi Console |
 | Responsive (768px / 375px) | Thu nhỏ DevTools | Tự co giãn linh hoạt, không tràn ngang (scrollWidth <= viewport) |
 | Accessibility & Hiệu năng | Duyệt bằng phím Tab | Có vòng :focus-visible, thuộc tính ARIA, decoding="async" và prefers-reduced-motion |
+
+## Demo trực tuyến (GitHub Pages)
+- Link xem trực tiếp: [https://gegedq.github.io/cse122-2551271240/ex16/](https://gegedq.github.io/cse122-2551271240/ex16/)
