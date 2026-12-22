@@ -30,3 +30,7 @@ ex15/
 
 ## Demo trực tuyến (GitHub Pages)
 - Link xem trực tiếp: [https://gegedq.github.io/cse122-2551271240/ex15/](https://gegedq.github.io/cse122-2551271240/ex15/)
+
+## Tác giả
+- **Sinh viên:** Nguyễn Đình Vũ — **MSV:** `2551271240`
+- **GitHub:** [gegedq/cse122-2551271240](https://github.com/gegedq/cse122-2551271240)
