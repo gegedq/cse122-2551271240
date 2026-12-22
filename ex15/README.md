@@ -1,4 +1,4 @@
-# Bài 15: Máy tính bỏ túi với JavaScript ($(System.Collections.Hashtable.id))
+# Bài 15: Máy tính bỏ túi với JavaScript (ex15)
 
 ## Mô tả
 Ứng dụng máy tính hỗ trợ nhập biểu thức, tính toán an toàn không dùng eval, hỗ trợ bàn phím và aria-live.
