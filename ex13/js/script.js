@@ -34,4 +34,7 @@ document.addEventListener("DOMContentLoaded", () => {
             loiChao.textContent = "Chào buổi tối";
         }
     }
+
+    capNhat();
+    setInterval(capNhat, 1000);
 });
