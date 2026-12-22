@@ -1,4 +1,4 @@
-# Bài 16: Ứng dụng Quản lý công việc (To-Do List) ($(System.Collections.Hashtable.id))
+# Bài 16: Ứng dụng Quản lý công việc (To-Do List) (`ex16`)
 
 ## Mô tả
 Cho phép thêm, đánh dấu hoàn thành, lọc và xóa công việc với giao diện responsive và trạng thái ARIA.
@@ -30,3 +30,7 @@ ex16/
 
 ## Demo trực tuyến (GitHub Pages)
 - Link xem trực tiếp: [https://gegedq.github.io/cse122-2551271240/ex16/](https://gegedq.github.io/cse122-2551271240/ex16/)
+
+## Tác giả
+- **Sinh viên:** Nguyễn Đình Vũ — **MSV:** `2551271240`
+- **GitHub:** [gegedq/cse122-2551271240](https://github.com/gegedq/cse122-2551271240)
