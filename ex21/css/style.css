@@ -123,3 +123,57 @@ body {
     font-weight: 600;
     color: #7c4a03;
 }
+
+.hop-bai-tap {
+    border: 1px solid var(--border-soft);
+    border-radius: 8px;
+    padding: 20px;
+    background-color: #fafafa;
+}
+
+.de-bai {
+    margin: 0 0 16px;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.khung-minh-hoa {
+    background-color: var(--surface);
+    border: 1px dashed #bdbdbd;
+    border-radius: 6px;
+    padding: 24px 16px;
+    text-align: center;
+}
+
+.khung-minh-hoa h3 {
+    margin: 0 0 10px;
+    color: var(--red-primary);
+    font-size: 20px;
+}
+
+.khung-minh-hoa p {
+    margin: 0;
+    font-size: 16px;
+    color: #1565C0;
+    font-weight: 600;
+}
+
+.vung-qc {
+    grid-area: qc;
+    padding: 16px;
+    border-left: 1px solid var(--border-soft);
+    background-color: #fafafa;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    align-items: center;
+}
+
+.vung-qc img {
+    width: 100%;
+    max-width: 180px;
+    height: auto;
+    display: block;
+    border-radius: 6px;
+    border: 1px solid var(--border-soft);
+}
