@@ -75,3 +75,8 @@ body {
 .hop-noi-dung p:last-child {
     margin-bottom: 0;
 }
+
+.dia-danh {
+    color: var(--highlight-red);
+    font-weight: 700;
+}
