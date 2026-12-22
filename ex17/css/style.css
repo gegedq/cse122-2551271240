@@ -1,0 +1,13 @@
+:root {
+    --page-bg: #fff7ed;
+    --surface: #FFFFFF;
+    --border-card: #fed7aa;
+    --border-input: #cbd5e1;
+    --primary: #c2410c;
+    --primary-hover: #9a3412;
+    --error-color: #dc2626;
+    --error-bg: #fef2f2;
+    --ok-color: #16a34a;
+    --text-main: #1f2937;
+    --text-muted: #6b7280;
+}
