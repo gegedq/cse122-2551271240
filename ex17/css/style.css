@@ -96,3 +96,41 @@ main {
     border: 2px solid var(--ok-color);
     background-color: var(--surface);
 }
+
+.tb {
+    font-size: 13px;
+    margin-top: 5px;
+    min-height: 18px;
+    font-weight: 500;
+}
+
+.tb.loi {
+    color: var(--error-color);
+}
+
+.tb.ok {
+    color: var(--ok-color);
+}
+
+.nut-dk {
+    width: 100%;
+    background-color: var(--primary);
+    color: var(--surface);
+    border: none;
+    border-radius: 8px;
+    padding: 12px;
+    font-size: 15.5px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 6px;
+    transition: background-color 0.2s ease;
+}
+
+.ket-qua-chung {
+    margin-top: 14px;
+    font-size: 14.5px;
+    font-weight: 600;
+    text-align: center;
+    min-height: 20px;
+    color: var(--ok-color);
+}
