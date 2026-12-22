@@ -67,4 +67,24 @@ document.addEventListener("DOMContentLoaded", () => {
         const soChuaXong = danhSachViec.filter((v) => !v.hoanThanh).length;
         chanTrangEl.textContent = `Còn ${soChuaXong} việc chưa hoàn thành`;
     }
+
+    formThem.addEventListener("submit", (event) => {
+        event.preventDefault();
+        const noiDung = oNhapViec.value.trim();
+        if (!noiDung) {
+            oNhapViec.focus();
+            return;
+        }
+
+        danhSachViec.push({
+            id: Date.now(),
+            ten: noiDung,
+            hoanThanh: false
+        });
+        oNhapViec.value = "";
+        oNhapViec.focus();
+        renderDanhSach();
+    });
+
+    renderDanhSach();
 });
