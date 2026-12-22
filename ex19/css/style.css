@@ -57,3 +57,21 @@ body {
         1px 1px 0 rgba(120, 75, 0, 0.35),
         3px 3px 6px rgba(0, 0, 0, 0.18);
 }
+
+.hop-noi-dung {
+    border: 2px dashed var(--orange-border);
+    border-radius: 8px;
+    padding: 18px 20px;
+    background-color: #fffaf0;
+}
+
+.hop-noi-dung p {
+    margin: 0 0 14px;
+    text-align: justify;
+    line-height: 1.7;
+    font-size: 15px;
+}
+
+.hop-noi-dung p:last-child {
+    margin-bottom: 0;
+}
