@@ -59,3 +59,40 @@ main {
     font-size: 14px;
     color: var(--text-muted);
 }
+
+.nhom-nhap {
+    margin-bottom: 16px;
+}
+
+.nhom-nhap label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+.nhom-nhap input {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid var(--border-input);
+    border-radius: 8px;
+    font-size: 14.5px;
+    font-family: inherit;
+    transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.nhom-nhap input:focus {
+    outline: none;
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(194, 65, 12, 0.14);
+}
+
+.nhom-nhap input.loi {
+    border: 2px solid var(--error-color);
+    background-color: var(--error-bg);
+}
+
+.nhom-nhap input.ok {
+    border: 2px solid var(--ok-color);
+    background-color: var(--surface);
+}
