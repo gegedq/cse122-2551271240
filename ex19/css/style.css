@@ -22,3 +22,19 @@ body {
     justify-content: center;
     align-items: center;
 }
+
+.khung-trang {
+    width: 100%;
+    max-width: 900px;
+}
+
+.bo-cuc-muine {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    gap: 26px;
+    align-items: start;
+    background-color: var(--surface);
+    padding: 26px;
+    border-radius: 12px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+}
