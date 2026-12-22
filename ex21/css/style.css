@@ -31,3 +31,42 @@ body {
         "menu main qc";
     box-shadow: 0 0 24px rgba(0, 0, 0, 0.1);
 }
+
+.vung-banner {
+    grid-area: banner;
+    min-height: 92px;
+    background-color: var(--red-primary);
+    background-image: url("../images/Nen_banner.jpg");
+    background-size: cover;
+    background-position: center;
+    color: var(--surface);
+    padding: 16px 24px;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+.logo-banner {
+    height: 60px;
+    width: auto;
+    display: block;
+    border-radius: 6px;
+}
+
+.vung-banner h1 {
+    margin: 0;
+    font-size: 26px;
+    text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.45);
+}
