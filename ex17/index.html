@@ -10,7 +10,7 @@
 </head>
 <body>
     <main>
-        <form class="the-dk" id="form-dang-ky" novalidate>
+        <form class="the-dk" id="form-dang-ky" novalidate aria-describedby="mo-ta-dk">
             <header class="dau-form">
                 <h1>Đăng ký tài khoản</h1>
                 <p id="mo-ta-dk">Dữ liệu được kiểm tra bằng JavaScript trước khi gửi.</p>
@@ -18,30 +18,30 @@
 
             <div class="nhom-nhap">
                 <label for="ho-ten">Họ và tên</label>
-                <input type="text" id="ho-ten" name="ho-ten" placeholder="Nguyễn Văn An">
-                <div class="tb" id="tb-ho-ten"></div>
+                <input type="text" id="ho-ten" name="ho-ten" placeholder="Nguyễn Văn An" autocomplete="name">
+                <div class="tb" id="tb-ho-ten" aria-live="polite"></div>
             </div>
 
             <div class="nhom-nhap">
                 <label for="email">Email</label>
-                <input type="email" id="email" name="email" placeholder="an.nv@tlu.edu.vn">
-                <div class="tb" id="tb-email"></div>
+                <input type="email" id="email" name="email" placeholder="an.nv@tlu.edu.vn" autocomplete="email">
+                <div class="tb" id="tb-email" aria-live="polite"></div>
             </div>
 
             <div class="nhom-nhap">
                 <label for="mat-khau">Mật khẩu</label>
-                <input type="password" id="mat-khau" name="mat-khau" placeholder="Ít nhất 6 ký tự">
-                <div class="tb" id="tb-mat-khau"></div>
+                <input type="password" id="mat-khau" name="mat-khau" placeholder="Ít nhất 6 ký tự" autocomplete="new-password">
+                <div class="tb" id="tb-mat-khau" aria-live="polite"></div>
             </div>
 
             <div class="nhom-nhap">
                 <label for="xac-nhan">Xác nhận mật khẩu</label>
-                <input type="password" id="xac-nhan" name="xac-nhan" placeholder="Nhập lại mật khẩu">
-                <div class="tb" id="tb-xac-nhan"></div>
+                <input type="password" id="xac-nhan" name="xac-nhan" placeholder="Nhập lại mật khẩu" autocomplete="new-password">
+                <div class="tb" id="tb-xac-nhan" aria-live="polite"></div>
             </div>
 
             <button type="submit" class="nut-dk">Đăng ký</button>
-            <div class="ket-qua-chung" id="ket-qua-chung"></div>
+            <div class="ket-qua-chung" id="ket-qua-chung" role="status" aria-live="polite"></div>
         </form>
     </main>
 </body>
