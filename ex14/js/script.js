@@ -74,5 +74,14 @@ document.addEventListener("DOMContentLoaded", () => {
 
         const tieuDe = document.createElement("h2");
         tieuDe.textContent = `${kyQuan.soThuTu}. ${kyQuan.ten}`;
+
+        const moTa = document.createElement("p");
+        moTa.textContent = kyQuan.moTa;
+
+        noiDung.appendChild(tieuDe);
+        noiDung.appendChild(moTa);
+        card.appendChild(img);
+        card.appendChild(noiDung);
+        luoi.appendChild(card);
     });
 });
