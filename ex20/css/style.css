@@ -35,3 +35,22 @@ body {
     max-width: 780px;
     text-align: center;
 }
+
+.phong-thi-nghiem h1 {
+    margin: 0 0 20px;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.khung-anh {
+    background-color: var(--stage-bg);
+    border-radius: 12px;
+    padding: 32px 24px;
+    margin: 0 auto 22px;
+    max-width: 540px;
+    box-shadow: 0 14px 36px rgba(0, 0, 0, 0.45);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+}
