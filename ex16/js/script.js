@@ -36,6 +36,35 @@ document.addEventListener("DOMContentLoaded", () => {
             mucTrai.appendChild(oKiem);
             mucTrai.appendChild(tenViec);
 
+            const toggleViec = () => {
+                viec.hoanThanh = !viec.hoanThanh;
+                renderDanhSach();
+            };
+
+            mucTrai.addEventListener("click", toggleViec);
+            mucTrai.addEventListener("keydown", (event) => {
+                if (event.key === "Enter" || event.key === " ") {
+                    event.preventDefault();
+                    toggleViec();
+                }
+            });
+
+            const nutXoa = document.createElement("button");
+            nutXoa.type = "button";
+            nutXoa.className = "nut-xoa";
+            nutXoa.textContent = "Xoá";
+            nutXoa.setAttribute("aria-label", `Xoá công việc ${viec.ten}`);
+            nutXoa.addEventListener("click", () => {
+                danhSachViec = danhSachViec.filter((item) => item.id !== viec.id);
+                renderDanhSach();
+            });
+
+            li.appendChild(mucTrai);
+            li.appendChild(nutXoa);
+            dsViecEl.appendChild(li);
         });
+
+        const soChuaXong = danhSachViec.filter((v) => !v.hoanThanh).length;
+        chanTrangEl.textContent = `Còn ${soChuaXong} việc chưa hoàn thành`;
     }
 });
