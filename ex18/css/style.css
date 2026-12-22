@@ -27,3 +27,17 @@ body {
     border-radius: 10px;
     box-shadow: 0 10px 26px rgba(0, 0, 0, 0.08);
 }
+
+.dau-bai h1 {
+    color: var(--orange-primary);
+    font-size: 30px;
+    margin: 0 0 20px;
+    line-height: 1.3;
+}
+
+.dau-bai h1 span {
+    display: block;
+    font-size: 0.6em;
+    font-weight: 400;
+    margin-top: 4px;
+}
