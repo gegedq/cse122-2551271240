@@ -43,3 +43,19 @@ main {
     padding: 28px 30px;
     box-shadow: 0 12px 28px rgba(194, 65, 12, 0.08);
 }
+
+.dau-form {
+    margin-bottom: 22px;
+}
+
+.dau-form h1 {
+    margin: 0 0 6px;
+    font-size: 24px;
+    color: var(--primary);
+}
+
+.dau-form p {
+    margin: 0;
+    font-size: 14px;
+    color: var(--text-muted);
+}
