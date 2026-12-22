@@ -39,15 +39,13 @@ document.addEventListener("DOMContentLoaded", () => {
 
         function parseTerm() {
             let left = parseFactor();
-            while (pos < expr.length && (expr[pos] === "*" || expr[pos] === "/" || expr[pos] === "%")) {
+            while (pos < expr.length && (expr[pos] === "*" || expr[pos] === "/")) {
                 const op = expr[pos++];
                 const right = parseFactor();
-                if ((op === "/" || op === "%") && right === 0) {
+                if (op === "/" && right === 0) {
                     throw new Error("Không thể chia cho 0");
                 }
-                if (op === "*") left *= right;
-                else if (op === "/") left /= right;
-                else left %= right;
+                left = op === "*" ? left * right : left / right;
             }
             return left;
         }
@@ -61,25 +59,33 @@ document.addEventListener("DOMContentLoaded", () => {
                 pos++;
                 return -parseFactor();
             }
+
+            let val;
             if (expr[pos] === "(") {
                 pos++;
-                const val = parseExpression();
+                val = parseExpression();
                 if (expr[pos] !== ")") {
                     throw new Error("Thiếu dấu ngoặc đóng");
                 }
                 pos++;
-                return val;
+            } else {
+                const start = pos;
+                let dotCount = 0;
+                while (pos < expr.length && (/[0-9]/.test(expr[pos]) || expr[pos] === ".")) {
+                    if (expr[pos] === ".") dotCount++;
+                    pos++;
+                }
+                if (start === pos || dotCount > 1) {
+                    throw new Error("Cú pháp số không hợp lệ");
+                }
+                val = parseFloat(expr.slice(start, pos));
             }
-            const start = pos;
-            let dotCount = 0;
-            while (pos < expr.length && (/[0-9]/.test(expr[pos]) || expr[pos] === ".")) {
-                if (expr[pos] === ".") dotCount++;
+
+            while (pos < expr.length && expr[pos] === "%") {
                 pos++;
+                val /= 100;
             }
-            if (start === pos || dotCount > 1) {
-                throw new Error("Cú pháp số không hợp lệ");
-            }
-            return parseFloat(expr.slice(start, pos));
+            return val;
         }
 
         const result = parseExpression();
@@ -90,16 +96,40 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
     function xuLyNhap(giaTri) {
-        const laToanTu = ["+", "−", "×", "÷", "%"].includes(giaTri);
+        const laToanTuHaiNgoi = ["+", "−", "×", "÷"].includes(giaTri);
+        const laPhanTram = giaTri === "%";
 
         if (vuaTinhXong) {
-            if (!laToanTu) {
+            if (!laToanTuHaiNgoi && !laPhanTram) {
                 bieuThuc = "";
             }
             vuaTinhXong = false;
         }
 
-        bieuThuc += laToanTu ? ` ${giaTri} ` : giaTri;
+        bieuThuc += laToanTuHaiNgoi ? ` ${giaTri} ` : giaTri;
+        capNhatManHinh();
+    }
+
+    function themNgoacDon() {
+        if (vuaTinhXong) {
+            bieuThuc = "";
+            vuaTinhXong = false;
+        }
+
+        const daRutGon = bieuThuc.trimEnd();
+        const kyTuCuoi = daRutGon.slice(-1);
+        const soNgoacMo = (daRutGon.match(/\(/g) || []).length;
+        const soNgoacDong = (daRutGon.match(/\)/g) || []).length;
+        const sauGiaTri = /[0-9)%]/.test(kyTuCuoi);
+
+        if (soNgoacMo > soNgoacDong && sauGiaTri) {
+            bieuThuc = `${daRutGon})`;
+        } else if (sauGiaTri) {
+            bieuThuc = `${daRutGon} × (`;
+        } else {
+            bieuThuc += "(";
+        }
+
         capNhatManHinh();
     }
 
@@ -133,6 +163,8 @@ document.addEventListener("DOMContentLoaded", () => {
             xoaHet();
         } else if (action === "equals") {
             tinhKetQua();
+        } else if (action === "paren") {
+            themNgoacDon();
         } else if (value) {
             xuLyNhap(value);
         }
