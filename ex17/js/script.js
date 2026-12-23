@@ -16,6 +16,7 @@ document.addEventListener("DOMContentLoaded", () => {
     function datTrangThai(inputEl, tbEl, hopLe, thongBao) {
         inputEl.classList.remove("loi", "ok");
         tbEl.classList.remove("loi", "ok");
+        inputEl.setAttribute("aria-invalid", String(!hopLe));
 
         if (hopLe) {
             inputEl.classList.add("ok");
@@ -85,4 +86,18 @@ document.addEventListener("DOMContentLoaded", () => {
         }
     });
     xacNhanInput.addEventListener("input", kiemTraXacNhan);
+
+    form.addEventListener("submit", (event) => {
+        event.preventDefault();
+        const ok1 = kiemTraHoTen();
+        const ok2 = kiemTraEmail();
+        const ok3 = kiemTraMatKhau();
+        const ok4 = kiemTraXacNhan();
+
+        if (ok1 && ok2 && ok3 && ok4) {
+            ketQuaChung.textContent = `✓ Đăng ký thành công cho ${hoTenInput.value.trim()} (${emailInput.value.trim()})!`;
+        } else {
+            ketQuaChung.textContent = "";
+        }
+    });
 });
