@@ -86,3 +86,12 @@ body {
     color: var(--highlight-red);
     font-weight: 700;
 }
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+}
