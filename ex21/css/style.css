@@ -215,3 +215,77 @@ body {
         flex-wrap: wrap;
     }
 }
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        color-scheme: dark;
+        --surface: #1e293b;
+        --text-main: #e2e8f0;
+        --border-soft: #334155;
+        --yellow-soft: #3b2f0b;
+    }
+
+    body {
+        background-color: #0f172a;
+    }
+
+    .vung-banner,
+    .vung-menu a {
+        color: #ffffff;
+    }
+
+    .thanh-muc-phu {
+        color: #fde68a;
+        border-color: #854d0e;
+    }
+
+    .hop-bai-tap,
+    .vung-qc {
+        background-color: #162032;
+    }
+
+    .khung-minh-hoa h3 {
+        color: #f87171;
+    }
+
+    .khung-minh-hoa p {
+        color: #93c5fd;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        color-scheme: dark;
+        --surface: #1e293b;
+        --text-main: #e2e8f0;
+        --border-soft: #334155;
+        --yellow-soft: #3b2f0b;
+    }
+
+    body {
+        background-color: #0f172a;
+    }
+
+    .vung-banner,
+    .vung-menu a {
+        color: #ffffff;
+    }
+
+    .thanh-muc-phu {
+        color: #fde68a;
+        border-color: #854d0e;
+    }
+
+    .hop-bai-tap,
+    .vung-qc {
+        background-color: #162032;
+    }
+
+    .khung-minh-hoa h3 {
+        color: #f87171;
+    }
+
+    .khung-minh-hoa p {
+        color: #93c5fd;
+    }
+}
