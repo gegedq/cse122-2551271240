@@ -114,3 +114,35 @@ textarea:focus-visible {
     outline: 2px solid currentColor;
     outline-offset: 2px;
 }
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        color-scheme: dark;
+        --gold-title: #facc15;
+        --orange-border: #fb923c;
+        --highlight-red: #f87171;
+        --page-bg: #0f172a;
+        --surface: #1e293b;
+        --text-main: #e2e8f0;
+    }
+
+    .hop-noi-dung {
+        background-color: #162032;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        color-scheme: dark;
+        --gold-title: #facc15;
+        --orange-border: #fb923c;
+        --highlight-red: #f87171;
+        --page-bg: #0f172a;
+        --surface: #1e293b;
+        --text-main: #e2e8f0;
+    }
+
+    .hop-noi-dung {
+        background-color: #162032;
+    }
+}
