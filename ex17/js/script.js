@@ -40,5 +40,49 @@ document.addEventListener("DOMContentLoaded", () => {
         return datTrangThai(hoTenInput, tbHoTen, true);
     }
 
+    function kiemTraEmail() {
+        const val = emailInput.value.trim();
+        if (!val) {
+            return datTrangThai(emailInput, tbEmail, false, "Vui lòng nhập địa chỉ email");
+        }
+        if (!val.includes("@")) {
+            return datTrangThai(emailInput, tbEmail, false, "Email không hợp lệ (thiếu ký tự @)");
+        }
+        if (!emailRegex.test(val)) {
+            return datTrangThai(emailInput, tbEmail, false, "Email không hợp lệ (thiếu tên miền)");
+        }
+        return datTrangThai(emailInput, tbEmail, true);
+    }
+
+    function kiemTraMatKhau() {
+        const val = matKhauInput.value;
+        if (!val) {
+            return datTrangThai(matKhauInput, tbMatKhau, false, "Vui lòng nhập mật khẩu");
+        }
+        if (val.length < 6) {
+            return datTrangThai(matKhauInput, tbMatKhau, false, "Mật khẩu phải có ít nhất 6 ký tự");
+        }
+        return datTrangThai(matKhauInput, tbMatKhau, true);
+    }
+
+    function kiemTraXacNhan() {
+        const val = xacNhanInput.value;
+        if (!val) {
+            return datTrangThai(xacNhanInput, tbXacNhan, false, "Vui lòng nhập lại mật khẩu");
+        }
+        if (val !== matKhauInput.value) {
+            return datTrangThai(xacNhanInput, tbXacNhan, false, "Mật khẩu xác nhận không khớp");
+        }
+        return datTrangThai(xacNhanInput, tbXacNhan, true);
+    }
+
     hoTenInput.addEventListener("input", kiemTraHoTen);
+    emailInput.addEventListener("input", kiemTraEmail);
+    matKhauInput.addEventListener("input", () => {
+        kiemTraMatKhau();
+        if (xacNhanInput.value) {
+            kiemTraXacNhan();
+        }
+    });
+    xacNhanInput.addEventListener("input", kiemTraXacNhan);
 });
