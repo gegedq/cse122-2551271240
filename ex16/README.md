@@ -40,3 +40,29 @@ function luuDanhSach() {
 
 1. Mở trực tiếp tệp `ex16/index.html` trên trình duyệt web hoặc chạy qua lệnh `npm start` / tiện ích **Live Server** trong VS Code.
 2. Thêm, đánh dấu hoàn thành, xóa công việc rồi tải lại trang (`F5`) để xác nhận dữ liệu được lưu trong `localStorage`.
+
+## Kiểm thử (Test Cases)
+
+| Hạng mục | Điều kiện kiểm tra | Kết quả mong đợi |
+| :--- | :--- | :--- |
+| Thêm & Xóa công việc | Nhập nội dung và bấm Thêm / Xóa | Mục mới hiển thị an toàn bằng `textContent`, bộ đếm cập nhật ngay |
+| Lưu trữ `localStorage` | Đánh dấu hoàn thành rồi bấm `F5` | Trạng thái và danh sách công việc được khôi phục nguyên vẹn |
+| Responsive (`768px` / `375px`) | Thu nhỏ DevTools | Khung danh sách tự co giãn, không tràn ngang |
+| Accessibility & Hiệu năng | Duyệt bằng phím `Tab` / `Space` | Có `role="checkbox"`, `aria-checked`, `:focus-visible` và `prefers-reduced-motion` |
+
+## Công nghệ sử dụng
+
+- HTML5 (Semantic HTML, ARIA `role="checkbox"`, `aria-checked`, `defer`)
+- CSS3 (CSS Variables `:root`, Flexbox, Responsive `@media`, Dark Mode)
+- JavaScript ES6+ (DOM Manipulation an toàn, `localStorage`, Keyboard Events)
+
+## Demo trực tuyến (GitHub Pages)
+
+- Link xem trực tiếp: [https://gegedq.github.io/cse122-2551271240/ex16/](https://gegedq.github.io/cse122-2551271240/ex16/)
+
+## Tác giả (Author)
+
+- **Sinh viên**: Nguyễn Đình Vũ
+- **Mã sinh viên**: `2551271240`
+- **Môn học**: CSE122 — Phát triển ứng dụng Web cơ bản
+- **Repository**: [https://github.com/gegedq/cse122-2551271240](https://github.com/gegedq/cse122-2551271240)
