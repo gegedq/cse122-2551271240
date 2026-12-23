@@ -1,36 +1,42 @@
-# Bài 16: Ứng dụng Quản lý công việc (To-Do List) (`ex16`)
+# Bài 16: Ứng dụng Quản lý công việc — To-Do List (`ex16`)
 
-## Mô tả
-Cho phép thêm, đánh dấu hoàn thành, lọc và xóa công việc với giao diện responsive và trạng thái ARIA.
+## Mô tả (Description)
 
-## Kỹ thuật sử dụng
-- HTML5 semantic, CSS3 (:root, @media), JavaScript DOM & Event Delegation
-- Accessibility: thứ tự heading chuẩn, thuộc tính ARIA, :focus-visible, hỗ trợ prefers-reduced-motion.
+Ứng dụng quản lý danh sách công việc hằng ngày (To-Do List) xây dựng bằng HTML5, CSS3 và JavaScript ES6+, cho phép thêm việc mới, đánh dấu hoàn thành, xóa mục, đếm tiến độ và lưu bền vững bằng `localStorage`.
 
 ## Cấu trúc thư mục
+
 ```text
 ex16/
-├── index.html
 ├── README.md
-├── css/style.css
-├── js/script.js
+├── index.html
+├── css/
+│   └── style.css
+└── js/
+    └── script.js
 ```
 
-## Cách chạy & Kiểm thử
-- Mở trực tiếp index.html trên trình duyệt hoặc chạy bằng **Live Server** trên VS Code.
-- Kiểm tra hiển thị responsive trên Desktop (1280px), Tablet (768px) và Mobile (375px).
-- Kiểm tra DevTools **Console** và **Network** không phát sinh lỗi 404 hoặc lỗi JavaScript.
+## Tính năng & đặc tả giao diện
 
-## Bảng kiểm thử (Test Cases)
-| Hạng mục | Điều kiện kiểm tra | Kết quả mong đợi |
-| :--- | :--- | :--- |
-| Giao diện Desktop (1280px) | Mở qua Live Server | Bố cục, màu sắc và ảnh hiển thị khớp đặc tả, 0 lỗi Console |
-| Responsive (768px / 375px) | Thu nhỏ DevTools | Tự co giãn linh hoạt, không tràn ngang (scrollWidth <= viewport) |
-| Accessibility & Hiệu năng | Duyệt bằng phím Tab | Có vòng :focus-visible, thuộc tính ARIA, decoding="async" và prefers-reduced-motion |
+- Form thêm công việc mới có kiểm tra chuỗi rỗng, tự động cập nhật danh sách và số lượng công việc hoàn thành ở chân trang.
+- Mỗi mục công việc gắn `role="checkbox"`, `aria-checked`, hỗ trợ thao tác chuột lẫn phím `Enter`/`Space`, không dùng `innerHTML` cho dữ liệu người dùng nhập (`textContent` chống XSS).
+- Lưu và khôi phục trạng thái danh sách tự động qua `localStorage`, kết hợp lớp `.sr-only` chuẩn `clip-path: inset(50%)`, `:focus-visible`, chế độ tối (`prefers-color-scheme: dark`) và `prefers-reduced-motion`.
 
-## Demo trực tuyến (GitHub Pages)
-- Link xem trực tiếp: [https://gegedq.github.io/cse122-2551271240/ex16/](https://gegedq.github.io/cse122-2551271240/ex16/)
+## Minh họa mã nguồn nổi bật
 
-## Tác giả
-- **Sinh viên:** Nguyễn Đình Vũ — **MSV:** `2551271240`
-- **GitHub:** [gegedq/cse122-2551271240](https://github.com/gegedq/cse122-2551271240)
+```js
+const STORAGE_KEY = "cse122_ex16_todos";
+
+function luuDanhSach() {
+    try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(danhSachViec));
+    } catch (_) {
+        // Bỏ qua khi trình duyệt tắt quyền lưu trữ
+    }
+}
+```
+
+## Hướng dẫn chạy (Usage)
+
+1. Mở trực tiếp tệp `ex16/index.html` trên trình duyệt web hoặc chạy qua lệnh `npm start` / tiện ích **Live Server** trong VS Code.
+2. Thêm, đánh dấu hoàn thành, xóa công việc rồi tải lại trang (`F5`) để xác nhận dữ liệu được lưu trong `localStorage`.
