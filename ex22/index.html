@@ -12,7 +12,14 @@
     <main class="khung-trang">
         <header class="thanh-dau">
             <h1>Chế độ Tối / Sáng</h1>
-            <button type="button" class="cong-gat" id="cong-gat">
+            <button
+                type="button"
+                class="cong-gat"
+                id="cong-gat"
+                role="switch"
+                aria-checked="false"
+                aria-label="Chuyển đổi chế độ Sáng và Tối"
+            >
                 <span class="nut-tron" aria-hidden="true"></span>
             </button>
         </header>
@@ -38,5 +45,7 @@
             Đây là giao diện ở chế độ <strong id="ten-che-do">SÁNG</strong> (đang bật).
         </footer>
     </main>
+
+    <script src="js/script.js" defer></script>
 </body>
 </html>
