@@ -32,30 +32,33 @@ Kho lưu trữ các bài thực hành môn **Lập trình Web (CSE122)** — Tr�
 
 ---
 
-## Chương 2: Lập trình tương tác với JavaScript (`ex12/` – `ex16/` — đang cập nhật)
+## Chương 2: Lập trình tương tác với JavaScript (`ex12/` – `ex17/`)
 
 | Bài | Mã nguồn | Tài liệu | Tên bài tập | Kỹ thuật chính |
 | :-: | :--- | :--- | :--- | :--- |
 | **12** | [`ex12/`](ex12/index.html) | [README](ex12/README.md) | In lịch tờ theo Ngày – Tháng – Năm | JS `Date`, `Intl.DateTimeFormat`, kiểm tra ngày hợp lệ, `<script defer>` |
 | **13** | [`ex13/`](ex13/index.html) | [README](ex13/README.md) | Đồng hồ số điện tử thời gian thực | Bộ ảnh chữ số `00.gif–09.gif`, `setInterval`, `@keyframes blink` |
 | **14** | [`ex14/`](ex14/index.html) | [README](ex14/README.md) | 6 kỳ quan thiên nhiên Việt Nam | Render DOM động từ mảng dữ liệu JS, CSS Grid 3×2, `loading="lazy"` |
-| **15** | [`ex15/`](ex15/index.html) | [README](ex15/README.md) | Máy tính bỏ túi đơn giản | Parser biểu thức đệ quy an toàn (không `eval`), hỗ trợ bàn phím |
-| **16** | [`ex16/`](ex16/index.html) | [README](ex16/README.md) | Ứng dụng Danh sách việc cần làm (To-do List) | Thêm/xóa/đánh dấu hoàn thành, `role="checkbox"`, đếm việc `aria-live` |
+| **15** | [`ex15/`](ex15/index.html) | [README](ex15/README.md) | Máy tính bỏ túi đơn giản | Parser biểu thức đệ quy an toàn (không `eval`), bàn phím, `<noscript>` |
+| **16** | [`ex16/`](ex16/index.html) | [README](ex16/README.md) | Ứng dụng Danh sách việc cần làm (To-do List) | Thêm/xóa/hoàn thành, `localStorage`, `role="checkbox"`, `aria-live` |
+| **17** | [`ex17/`](ex17/index.html) | [README](ex17/README.md) | Biểu mẫu đăng ký & Kiểm tra dữ liệu thời gian thực | Real-time Form Validation, Regex Email, `aria-describedby`, `aria-invalid` |
 
 ---
 
-## Cấu trúc chuẩn mỗi bài tập
+## Cấu trúc chuẩn dự án & từng bài tập
 
 ```text
 cse122-2551271240/
-├── .gitignore
-├── README.md
+├── .editorconfig       # Chuẩn hóa định dạng mã nguồn (UTF-8, indent)
+├── .gitignore          # Loại trừ tệp tạm & thư mục hệ thống
+├── package.json        # Cấu hình lệnh chạy chuẩn dự án (npm start)
+├── README.md           # Tài liệu tổng quan môn học & mục lục các bài tập
 └── exNN/
-    ├── README.md       # Tài liệu mô tả, bảng kiểm thử & link demo từng bài
+    ├── README.md       # Tài liệu mô tả, đặc tả, bảng kiểm thử & link demo từng bài
     ├── index.html      # Tài liệu HTML5 ngữ nghĩa, SEO meta & favicon SVG
-    ├── css/style.css   # Biến :root, Flexbox/Grid, Responsive, Dark mode
-    ├── js/script.js    # Xử lý tương tác JavaScript (nếu có, nạp với defer)
-    └── images/         # Tài nguyên hình ảnh tối ưu kích thước
+    ├── css/style.css   # Biến :root, Flexbox/Grid, Responsive & Accessibility
+    ├── js/script.js    # Xử lý tương tác JavaScript (với bài có JS, nạp với defer)
+    └── images/         # Tài nguyên hình ảnh tối ưu kích thước (với bài có ảnh)
 ```
 
 ---
@@ -67,5 +70,5 @@ cse122-2551271240/
    git clone https://github.com/gegedq/cse122-2551271240.git
    cd cse122-2551271240
    ```
-2. **Chạy local server:** Mở bằng tiện ích **Live Server** trong VS Code hoặc chạy `python -m http.server 8000` / `npx serve .`.
+2. **Chạy local server:** Chạy lệnh `npm start` (sử dụng `npx serve .`), hoặc mở bằng tiện ích **Live Server** trong VS Code.
 3. **Quy chuẩn Git:** Chia nhỏ commit theo **Conventional Commits** (`feat(exNN):`, `style(exNN):`, `fix(exNN):`, `refactor(exNN):`, `perf(exNN):`, `docs(exNN):`).
