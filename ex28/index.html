@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Trang giới thiệu hành trình du lịch Việt Nam với trình chiếu ảnh Carousel và Nav Pills Tabs bằng Bootstrap 6.">
   <title>Khám phá điểm đến — Bài 28</title>
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231565C0'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='white' font-family='Arial' font-size='28' font-weight='bold'%3EW%3C/text%3E%3C/svg%3E">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231565C0'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='white' font-family='Arial' font-size='28' font-weight='bold'%3EW%3C/text%3E%3C/svg%3E">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css">
   <link rel="stylesheet" href="css/style.css">
 </head>
@@ -26,7 +26,10 @@
             <img
               src="images/1-vinh-ha-long.jpg"
               alt="Toàn cảnh Vịnh Hạ Long với các đảo đá vôi nổi trên mặt nước xanh ngọc"
+              width="1280"
+              height="855"
               class="d-block w-100 carousel-slide-img"
+              decoding="async"
             >
             <div class="position-absolute bottom-0 start-50 translate-middle-x mb-12 bg-black bg-opacity-50 fg-white text-center rounded px-7 py-3 carousel-caption-box">
               <h2 class="h5 mb-1">Vịnh Hạ Long</h2>
@@ -38,7 +41,11 @@
             <img
               src="images/2-son-doong.jpg"
               alt="Không gian hùng vĩ bên trong Hang Sơn Đoòng tại Quảng Bình"
+              width="768"
+              height="1024"
               class="d-block w-100 carousel-slide-img"
+              loading="lazy"
+              decoding="async"
             >
             <div class="position-absolute bottom-0 start-50 translate-middle-x mb-12 bg-black bg-opacity-50 fg-white text-center rounded px-7 py-3 carousel-caption-box">
               <h2 class="h5 mb-1">Hang Sơn Đoòng</h2>
@@ -50,7 +57,11 @@
             <img
               src="images/3-thac-ban-gioc.jpg"
               alt="Thác Bản Giốc trắng xóa giữa núi rừng Cao Bằng"
+              width="1280"
+              height="960"
               class="d-block w-100 carousel-slide-img"
+              loading="lazy"
+              decoding="async"
             >
             <div class="position-absolute bottom-0 start-50 translate-middle-x mb-12 bg-black bg-opacity-50 fg-white text-center rounded px-7 py-3 carousel-caption-box">
               <h2 class="h5 mb-1">Thác Bản Giốc</h2>
@@ -173,5 +184,7 @@
       </div>
     </section>
   </main>
+
+  <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
