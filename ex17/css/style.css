@@ -126,7 +126,8 @@ main {
     transition: background-color 0.2s ease;
 }
 
-.nut-dk:hover {
+.nut-dk:hover,
+.nut-dk:focus-visible {
     background-color: var(--primary-hover);
 }
 
@@ -137,4 +138,14 @@ main {
     text-align: center;
     min-height: 20px;
     color: var(--ok-color);
+}
+
+@media (max-width: 480px) {
+    .the-dk {
+        padding: 20px 16px;
+    }
+
+    .dau-form h1 {
+        font-size: 21px;
+    }
 }
