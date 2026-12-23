@@ -46,12 +46,6 @@ body {
     border-radius: 8px;
     object-fit: cover;
     box-shadow: 0 10px 24px rgba(0, 0, 0, 0.2);
-    transition: transform 0.25s ease, box-shadow 0.25s ease;
-}
-
-.cot-anh img:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 14px 28px rgba(0, 0, 0, 0.24);
 }
 
 .cot-noi-dung h1 {
@@ -59,7 +53,6 @@ body {
     color: var(--gold-title);
     font-size: 28px;
     line-height: 1.3;
-    letter-spacing: 0.2px;
     text-shadow:
         1px 1px 0 rgba(120, 75, 0, 0.35),
         3px 3px 6px rgba(0, 0, 0, 0.18);
@@ -70,7 +63,6 @@ body {
     border-radius: 8px;
     padding: 18px 20px;
     background-color: #fffaf0;
-    transition: background-color 0.2s ease, border-color 0.2s ease;
 }
 
 .hop-noi-dung p {
@@ -115,19 +107,13 @@ textarea:focus-visible {
     outline-offset: 2px;
 }
 
-@media (prefers-color-scheme: dark) {
-    :root {
-        color-scheme: dark;
-        --gold-title: #facc15;
-        --orange-border: #fb923c;
-        --highlight-red: #f87171;
-        --page-bg: #0f172a;
-        --surface: #1e293b;
-        --text-main: #e2e8f0;
-    }
-
-    .hop-noi-dung {
-        background-color: #162032;
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
     }
 }
 
