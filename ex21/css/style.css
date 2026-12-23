@@ -98,8 +98,10 @@ body {
     transition: background-color 0.2s ease;
 }
 
-.vung-menu a:hover {
+.vung-menu a:hover,
+.vung-menu a:focus-visible {
     background-color: rgba(255, 255, 255, 0.18);
+    outline: none;
 }
 
 .vung-main {
