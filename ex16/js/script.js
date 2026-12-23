@@ -1,14 +1,41 @@
 document.addEventListener("DOMContentLoaded", () => {
+    const STORAGE_KEY = "cse122_ex16_todos";
     const formThem = document.getElementById("form-them");
     const oNhapViec = document.getElementById("o-nhap-viec");
     const dsViecEl = document.getElementById("ds-viec");
     const chanTrangEl = document.getElementById("chan-trang");
 
-    let danhSachViec = [
+    const macDinh = [
         { id: 1, ten: "Đọc chương HTML5 cơ bản", hoanThanh: true },
         { id: 2, ten: "Làm bài tập CSS Grid", hoanThanh: false },
         { id: 3, ten: "Quay video OBS nộp bài", hoanThanh: false }
     ];
+
+    function taiDanhSach() {
+        try {
+            const raw = localStorage.getItem(STORAGE_KEY);
+            if (!raw) {
+                return macDinh;
+            }
+            const parsed = JSON.parse(raw);
+            if (Array.isArray(parsed)) {
+                return parsed;
+            }
+        } catch (_) {
+            // Bỏ qua khi trình duyệt tắt quyền lưu trữ hoặc dữ liệu hỏng
+        }
+        return macDinh;
+    }
+
+    function luuDanhSach() {
+        try {
+            localStorage.setItem(STORAGE_KEY, JSON.stringify(danhSachViec));
+        } catch (_) {
+            // Bỏ qua khi trình duyệt tắt quyền lưu trữ
+        }
+    }
+
+    let danhSachViec = taiDanhSach();
 
     function renderDanhSach() {
         dsViecEl.innerHTML = "";
@@ -38,6 +65,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
             const toggleViec = () => {
                 viec.hoanThanh = !viec.hoanThanh;
+                luuDanhSach();
                 renderDanhSach();
             };
 
@@ -56,6 +84,7 @@ document.addEventListener("DOMContentLoaded", () => {
             nutXoa.setAttribute("aria-label", `Xoá công việc ${viec.ten}`);
             nutXoa.addEventListener("click", () => {
                 danhSachViec = danhSachViec.filter((item) => item.id !== viec.id);
+                luuDanhSach();
                 renderDanhSach();
             });
 
@@ -81,6 +110,7 @@ document.addEventListener("DOMContentLoaded", () => {
             ten: noiDung,
             hoanThanh: false
         });
+        luuDanhSach();
         oNhapViec.value = "";
         oNhapViec.focus();
         renderDanhSach();
