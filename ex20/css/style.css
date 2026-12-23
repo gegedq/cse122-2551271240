@@ -179,3 +179,14 @@ body {
         font-size: 12.5px;
     }
 }
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        color-scheme: dark;
+    }
+
+    body {
+        background-color: #0f172a;
+        color: #e2e8f0;
+    }
+}
