@@ -87,6 +87,23 @@ body {
     font-weight: 700;
 }
 
+@media (max-width: 720px) {
+    .bo-cuc-muine {
+        grid-template-columns: 1fr;
+        padding: 18px;
+    }
+
+    .cot-anh img {
+        max-width: 340px;
+        margin: 0 auto;
+    }
+
+    .cot-noi-dung h1 {
+        font-size: 23px;
+        text-align: center;
+    }
+}
+
 a:focus-visible,
 button:focus-visible,
 input:focus-visible,
