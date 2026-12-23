@@ -77,12 +77,6 @@ body {
     border-radius: 8px;
     object-fit: cover;
     box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
-    transition: transform 0.25s ease, box-shadow 0.25s ease;
-}
-
-.cot-anh img:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 10px 22px rgba(0, 0, 0, 0.16);
 }
 
 .huong-vi {
@@ -137,15 +131,13 @@ textarea:focus-visible {
     outline-offset: 2px;
 }
 
-@media (prefers-color-scheme: dark) {
-    :root {
-        color-scheme: dark;
-        --orange-primary: #fb923c;
-        --green-primary: #4ade80;
-        --green-soft-bg: #132a1e;
-        --page-bg: #0f172a;
-        --surface: #1e293b;
-        --text-main: #e2e8f0;
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
     }
 }
 
