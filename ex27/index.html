@@ -76,6 +76,43 @@
                 </article>
             </div>
         </section>
+
+        <section class="accordion theme-primary mt-7 shadow-sm" id="ac" aria-label="Thông tin hữu ích">
+            <details class="accordion-item" name="ac" open>
+                <summary class="accordion-header">
+                    Kinh nghiệm du lịch
+                    <svg class="accordion-icon" viewBox="0 0 16 16" aria-hidden="true">
+                        <path fill="currentColor" d="M4.646 5.646a.5.5 0 0 1 .708 0L8 8.293l2.646-2.647a.5.5 0 0 1 .708.708l-3 3a.5.5 0 0 1-.708 0l-3-3a.5.5 0 0 1 0-.708z"/>
+                    </svg>
+                </summary>
+                <div class="accordion-body">
+                    Nên đặt vé trước 2 tuần và chuẩn bị trang phục phù hợp theo mùa.
+                </div>
+            </details>
+
+            <details class="accordion-item" name="ac">
+                <summary class="accordion-header">
+                    Chi phí dự kiến
+                    <svg class="accordion-icon" viewBox="0 0 16 16" aria-hidden="true">
+                        <path fill="currentColor" d="M4.646 5.646a.5.5 0 0 1 .708 0L8 8.293l2.646-2.647a.5.5 0 0 1 .708.708l-3 3a.5.5 0 0 1-.708 0l-3-3a.5.5 0 0 1 0-.708z"/>
+                    </svg>
+                </summary>
+                <div class="accordion-body">
+                    Chi phí trung bình từ 2.500.000đ đến 5.500.000đ/người.
+                </div>
+            </details>
+        </section>
     </main>
+
+    <dialog class="dialog" id="md" aria-labelledby="mdTitle">
+        <div class="dialog-header">
+            <h2 class="h5 dialog-title" id="mdTitle">Thông tin điểm đến</h2>
+            <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Đóng hộp thoại"></button>
+        </div>
+        <div class="dialog-body" id="mdBody"></div>
+        <div class="dialog-footer">
+            <button type="button" class="btn-solid theme-secondary" data-bs-dismiss="dialog">Đóng</button>
+        </div>
+    </dialog>
 </body>
 </html>
