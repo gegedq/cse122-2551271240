@@ -164,3 +164,18 @@ body {
 .fx-alpha {
     opacity: 0.45;
 }
+
+@media (max-width: 480px) {
+    .khung-anh {
+        padding: 22px 14px;
+    }
+
+    .chu-nghe-thuat {
+        font-size: 25px;
+    }
+
+    .thanh-nut button {
+        padding: 7px 10px;
+        font-size: 12.5px;
+    }
+}
