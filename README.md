@@ -45,6 +45,17 @@ Kho lưu trữ các bài thực hành môn **Lập trình Web (CSE122)** — Tr�
 
 ---
 
+## Chương 3: CSS3 Hiện Đại — Bố Cục & Hiệu Ứng Nâng Cao (`ex18/` – `ex21/` — đang cập nhật)
+
+| Bài | Mã nguồn | Tài liệu | Tên bài tập | Kỹ thuật chính |
+| :-: | :--- | :--- | :--- | :--- |
+| **18** | [`ex18/`](ex18/index.html) | [README](ex18/README.md) | Bài viết “Bông điên điển” & Danh sách ẩm thực 2 cột | CSS Grid `2fr 1fr`, Drop Cap `::first-letter`, `columns: 2`, `icon_list_c.gif` |
+| **19** | [`ex19/`](ex19/index.html) | [README](ex19/README.md) | Trang địa danh “Mũi Né – Huyền bí và quyến rũ” | CSS Grid `300px 1fr`, `text-shadow` đa lớp, viền nét đứt, dark mode |
+| **20** | [`ex20/`](ex20/index.html) | [README](ex20/README.md) | Phòng thí nghiệm hiệu ứng ảnh với CSS3 & SVG Filter | 13 bộ lọc CSS3/SVG (`#song`), `aria-pressed`, `aria-live`, phím mũi tên |
+| **21** | [`ex21/`](ex21/index.html) | [README](ex21/README.md) | Bố cục cổng thông tin 4 vùng với CSS Grid Areas | `grid-template-areas`, `aria-current`, `clip-path: inset(50%)`, responsive |
+
+---
+
 ## Cấu trúc chuẩn dự án & từng bài tập
 
 ```text
