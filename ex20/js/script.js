@@ -26,4 +26,16 @@ document.addEventListener("DOMContentLoaded", () => {
         const nut = event.target.closest("button");
         if (nut) apDungHieuUng(nut);
     });
+
+    thanhNut.addEventListener("keydown", (event) => {
+        if (event.key !== "ArrowRight" && event.key !== "ArrowLeft") return;
+        const idx = danhSachNut.indexOf(document.activeElement);
+        if (idx === -1) return;
+
+        event.preventDefault();
+        const delta = event.key === "ArrowRight" ? 1 : -1;
+        const nextBtn = danhSachNut[(idx + delta + danhSachNut.length) % danhSachNut.length];
+        nextBtn.focus();
+        apDungHieuUng(nextBtn);
+    });
 });
