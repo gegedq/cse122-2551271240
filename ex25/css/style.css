@@ -12,3 +12,11 @@
 .card {
     transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
+
+.card-title {
+    line-height: 1.35;
+}
+
+.card-text {
+    line-height: 1.6;
+}
