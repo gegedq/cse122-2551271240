@@ -1,0 +1,10 @@
+:root {
+    --primary: #4f46e5;
+    --primary-hover: #4338ca;
+    --page-bg: #f8fafc;
+    --surface: #ffffff;
+    --border-soft: #e2e8f0;
+    --text-heading: #0f172a;
+    --text-body: #334155;
+    --text-muted: #64748b;
+}
