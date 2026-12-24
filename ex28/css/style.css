@@ -4,3 +4,7 @@
   --carousel-height-mobile: 240px;
   --focus-ring-color: #0d6efd;
 }
+
+.container {
+  max-width: 900px;
+}
