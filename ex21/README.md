@@ -25,3 +25,28 @@ ex21/
 - Bố cục 4 vùng chuẩn bằng `grid-template-areas` (`200px 1fr 200px`), tự động xếp dọc 1 cột dưới `820px`.
 - Banner dùng ảnh nền `Nen_banner.jpg` kết hợp logo `LogoTT.gif` và tiêu đề `h1.sr-only` (`clip-path: inset(50%)`) đảm bảo SEO mà không đè chữ lên ảnh.
 - Hỗ trợ chế độ tối đồng bộ biến màu `:root`, `:focus-visible` và `decoding="async"`.
+
+## Minh họa mã nguồn nổi bật
+
+```css
+.luoi-cong-thong-tin {
+    display: grid;
+    grid-template-columns: 200px 1fr 200px;
+    grid-template-areas:
+        "banner banner banner"
+        "menu main qc";
+}
+```
+
+## Hướng dẫn chạy (Usage)
+
+1. Mở trực tiếp tệp `ex21/index.html` trên trình duyệt web hoặc chạy qua tiện ích **Live Server** trong VS Code.
+2. Mở DevTools (`F12`) kiểm tra giao diện trên Desktop (`1280px`), Tablet (`768px`) và Mobile (`375px`).
+
+## Kiểm thử (Test Cases)
+
+| Hạng mục | Điều kiện kiểm tra | Kết quả mong đợi |
+| :--- | :--- | :--- |
+| Giao diện Desktop (`1280px`) | Mở qua Live Server | Bố cục, màu sắc, ảnh và thành phần khớp đặc tả, 0 lỗi Console/Network |
+| Responsive (`768px` / `375px`) | Thu nhỏ khung trình duyệt | Tự co giãn theo `@media` / Bootstrap Grid, không tràn ngang |
+| Accessibility & Hiệu năng | Duyệt bằng phím `Tab` | Có vòng `:focus-visible`, thuộc tính ARIA, `decoding="async"` và `prefers-reduced-motion` |
