@@ -8,3 +8,24 @@
     --text-body: #334155;
     --text-muted: #64748b;
 }
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    padding: 40px 16px;
+    background-color: var(--page-bg);
+    color: var(--text-body);
+    font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.pricing-wrapper {
+    width: 100%;
+    max-width: 980px;
+}
