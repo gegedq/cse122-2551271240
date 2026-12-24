@@ -14,3 +14,7 @@
 .club-card .form-field {
     min-width: 0;
 }
+
+.club-card .card-header {
+    border-bottom: 0;
+}
