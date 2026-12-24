@@ -23,6 +23,10 @@
   transition: opacity 0.2s ease;
 }
 
+.carousel-overlay-controls button:hover {
+  opacity: 0.9;
+}
+
 .carousel-caption-box h2 {
   letter-spacing: 0.01em;
 }
