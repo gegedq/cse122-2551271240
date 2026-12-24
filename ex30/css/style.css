@@ -21,6 +21,7 @@
 }
 
 .kpi-card {
+  border-radius: 0.75rem;
   transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
