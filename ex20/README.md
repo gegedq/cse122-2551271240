@@ -22,7 +22,7 @@ ex20/
 
 - Trình diễn 13 hiệu ứng chuyển đổi tức thời: Gray, Xray, Invert, Flip H, FlipV, Glow, Shadow, Bold Shadow, DropShadow, Blur, Wave (`url(#song)`), Mask và Alpha.
 - Chữ nghệ thuật gradient vàng kim bằng `background-clip: text`.
-- JavaScript nạp với `defer`, cập nhật trạng thái nút đang chọn (`aria-pressed`, `aria-live="polite"`) và hỗ trợ điều hướng bàn phím mũi tên (`ArrowLeft`/`ArrowRight`) cùng `:focus-visible`.
+- JavaScript nạp với `defer`, cập nhật trạng thái nút đang chọn và hỗ trợ điều hướng bàn phím `:focus-visible`.
 
 ## Minh họa mã nguồn nổi bật
 
@@ -48,3 +48,20 @@ ex20/
 | Giao diện Desktop (`1280px`) | Mở qua Live Server | Bố cục, màu sắc, ảnh và thành phần khớp đặc tả, 0 lỗi Console/Network |
 | Responsive (`768px` / `375px`) | Thu nhỏ khung trình duyệt | Tự co giãn theo `@media` / Bootstrap Grid, không tràn ngang |
 | Accessibility & Hiệu năng | Duyệt bằng phím `Tab` | Có vòng `:focus-visible`, thuộc tính ARIA, `decoding="async"` và `prefers-reduced-motion` |
+
+## Công nghệ sử dụng
+
+- HTML5 (Inline SVG Filter `<filter id="song">`, Semantic `nav`)
+- CSS3 (Filter, Transform, Mask, Gradient Text, Responsive)
+- JavaScript ES6+ (Event Delegation, `defer`)
+
+## Demo trực tuyến (GitHub Pages)
+
+- Link xem trực tiếp: [https://gegedq.github.io/cse122-2551271240/ex20/](https://gegedq.github.io/cse122-2551271240/ex20/)
+
+## Tác giả (Author)
+
+- **Sinh viên**: Nguyễn Đình Vũ
+- **Mã sinh viên**: `2551271240`
+- **Môn học**: CSE122 — Phát triển ứng dụng Web cơ bản
+- **Repository**: [https://github.com/gegedq/cse122-2551271240](https://github.com/gegedq/cse122-2551271240)
