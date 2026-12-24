@@ -18,3 +18,7 @@
 .club-card .card-header {
     border-bottom: 0;
 }
+
+.club-card .form-label {
+    font-weight: 600;
+}
