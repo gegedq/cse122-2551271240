@@ -6,3 +6,7 @@
 .club-card {
     max-width: 720px;
 }
+
+.d-flex.flex-wrap {
+    flex-wrap: wrap;
+}
