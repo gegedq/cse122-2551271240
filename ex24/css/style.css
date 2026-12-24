@@ -70,6 +70,61 @@ body {
     box-shadow: 0 18px 36px rgba(79, 70, 229, 0.22);
 }
 
+.plan-badge {
+    align-self: flex-start;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    padding: 4px 10px;
+    border-radius: 999px;
+    background-color: #f1f5f9;
+    color: var(--text-muted);
+    margin-bottom: 14px;
+}
+
+.plan.hot .plan-badge {
+    background-color: #eef2ff;
+    color: var(--primary);
+}
+
+.plan h2 {
+    margin: 0 0 10px;
+    font-size: 22px;
+    color: var(--text-heading);
+}
+
+.plan-price {
+    margin: 0 0 20px;
+    font-size: 32px;
+    font-weight: 800;
+    color: var(--text-heading);
+}
+
+.plan-price span {
+    font-size: 15px;
+    font-weight: 500;
+    color: var(--text-muted);
+}
+
+.plan-features {
+    list-style: none;
+    margin: 0 0 24px;
+    padding: 0;
+    flex: 1;
+}
+
+.plan-features li {
+    padding: 8px 0;
+    border-bottom: 1px solid #f1f5f9;
+    font-size: 14.5px;
+}
+
+.plan-features li::before {
+    content: "✓ ";
+    color: var(--primary);
+    font-weight: 700;
+}
+
 .plan-btn {
     display: block;
     width: 100%;
@@ -84,4 +139,9 @@ body {
     font-weight: 600;
     color: var(--primary);
     background-color: #eef2ff;
+}
+
+.plan.hot .plan-btn {
+    background-color: var(--primary);
+    color: var(--surface);
 }
