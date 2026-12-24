@@ -23,3 +23,31 @@ ex18/
 - Chữ cái đầu Drop Cap `3rem` màu cam nổi bật chỉ áp dụng cho đoạn văn đầu tiên.
 - Hộp `<aside class="huong-vi">` viền xanh lá `2px solid #2E7D32`, nền xanh nhạt `#f4fbf4`, danh sách chia 2 cột tự chuyển 1 cột dưới `680px`.
 - Hỗ trợ chế độ tối (`prefers-color-scheme: dark`), `:focus-visible` và `decoding="async"`.
+
+## Minh họa mã nguồn nổi bật
+
+```css
+.cot-bai {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 24px;
+}
+
+.huong-vi ul {
+    columns: 2;
+    column-gap: 28px;
+}
+```
+
+## Hướng dẫn chạy (Usage)
+
+1. Mở trực tiếp tệp `ex18/index.html` trên trình duyệt web hoặc chạy qua tiện ích **Live Server** trong VS Code.
+2. Mở DevTools (`F12`) kiểm tra giao diện trên Desktop (`1280px`), Tablet (`768px`) và Mobile (`375px`).
+
+## Kiểm thử (Test Cases)
+
+| Hạng mục | Điều kiện kiểm tra | Kết quả mong đợi |
+| :--- | :--- | :--- |
+| Giao diện Desktop (`1280px`) | Mở qua Live Server | Bố cục, màu sắc, ảnh và thành phần khớp đặc tả, 0 lỗi Console/Network |
+| Responsive (`768px` / `375px`) | Thu nhỏ khung trình duyệt | Tự co giãn theo `@media` / Bootstrap Grid, không tràn ngang |
+| Accessibility & Hiệu năng | Duyệt bằng phím `Tab` | Có vòng `:focus-visible`, thuộc tính ARIA, `decoding="async"` và `prefers-reduced-motion` |
