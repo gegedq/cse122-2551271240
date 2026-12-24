@@ -10,3 +10,8 @@
 .table-responsive {
   overflow-x: auto;
 }
+
+.table th,
+.table td {
+  vertical-align: middle;
+}
