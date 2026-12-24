@@ -20,9 +20,18 @@
   transition: background-color 0.2s ease, opacity 0.2s ease;
 }
 
+.sidebar-link:hover {
+  background-color: var(--sidebar-hover-bg);
+  opacity: 1;
+}
+
 .kpi-card {
   border-radius: 0.75rem;
   transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.kpi-card:hover {
+  transform: translateY(-2px);
 }
 
 .sidebar .nav-link {
