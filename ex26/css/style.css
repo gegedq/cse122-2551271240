@@ -10,3 +10,7 @@
 .d-flex.flex-wrap {
     flex-wrap: wrap;
 }
+
+.club-card .form-field {
+    min-width: 0;
+}
