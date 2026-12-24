@@ -8,3 +8,7 @@
     height: 175px;
     object-fit: cover;
 }
+
+.card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
