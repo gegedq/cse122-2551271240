@@ -23,3 +23,7 @@
 .table tbody tr:hover {
   background-color: rgba(13, 110, 253, 0.04);
 }
+
+.page-link {
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
