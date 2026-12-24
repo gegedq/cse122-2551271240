@@ -2,3 +2,7 @@
     --club-card-max-width: 720px;
     --focus-ring-color: #198754;
 }
+
+.club-card {
+    max-width: 720px;
+}
