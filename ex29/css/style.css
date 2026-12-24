@@ -19,3 +19,7 @@
 .table thead th {
   white-space: nowrap;
 }
+
+.table tbody tr:hover {
+  background-color: rgba(13, 110, 253, 0.04);
+}
