@@ -22,3 +22,7 @@
 .carousel-overlay-controls button {
   transition: opacity 0.2s ease;
 }
+
+.carousel-caption-box h2 {
+  letter-spacing: 0.01em;
+}
