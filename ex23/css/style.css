@@ -22,3 +22,25 @@ body {
     max-width: 1020px;
     margin: 0 auto;
 }
+
+.dau-trang {
+    text-align: center;
+    margin-bottom: 28px;
+}
+
+.dau-trang h1 {
+    margin: 0 0 8px;
+    font-size: 28px;
+}
+
+.dau-trang p {
+    margin: 0;
+    color: var(--text-muted);
+    font-size: 15px;
+}
+
+.luoi-anh {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
