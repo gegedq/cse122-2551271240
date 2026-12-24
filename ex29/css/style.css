@@ -15,3 +15,7 @@
 .table td {
   vertical-align: middle;
 }
+
+.table thead th {
+  white-space: nowrap;
+}
