@@ -8,3 +8,8 @@
 .container {
   max-width: 900px;
 }
+
+.carousel-caption-box {
+  width: max-content;
+  max-width: calc(100% - 2rem);
+}
