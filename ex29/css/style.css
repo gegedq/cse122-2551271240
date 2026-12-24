@@ -6,3 +6,7 @@
 .table {
   min-width: 640px;
 }
+
+.table-responsive {
+  overflow-x: auto;
+}
