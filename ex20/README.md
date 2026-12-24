@@ -23,3 +23,28 @@ ex20/
 - Trình diễn 13 hiệu ứng chuyển đổi tức thời: Gray, Xray, Invert, Flip H, FlipV, Glow, Shadow, Bold Shadow, DropShadow, Blur, Wave (`url(#song)`), Mask và Alpha.
 - Chữ nghệ thuật gradient vàng kim bằng `background-clip: text`.
 - JavaScript nạp với `defer`, cập nhật trạng thái nút đang chọn (`aria-pressed`, `aria-live="polite"`) và hỗ trợ điều hướng bàn phím mũi tên (`ArrowLeft`/`ArrowRight`) cùng `:focus-visible`.
+
+## Minh họa mã nguồn nổi bật
+
+```css
+.fx-wave {
+    filter: url(#song);
+}
+
+.fx-glow {
+    filter: brightness(1.25) drop-shadow(0 0 18px rgba(255, 215, 0, 0.9));
+}
+```
+
+## Hướng dẫn chạy (Usage)
+
+1. Mở trực tiếp tệp `ex20/index.html` trên trình duyệt web hoặc chạy qua tiện ích **Live Server** trong VS Code.
+2. Mở DevTools (`F12`) kiểm tra giao diện trên Desktop (`1280px`), Tablet (`768px`) và Mobile (`375px`).
+
+## Kiểm thử (Test Cases)
+
+| Hạng mục | Điều kiện kiểm tra | Kết quả mong đợi |
+| :--- | :--- | :--- |
+| Giao diện Desktop (`1280px`) | Mở qua Live Server | Bố cục, màu sắc, ảnh và thành phần khớp đặc tả, 0 lỗi Console/Network |
+| Responsive (`768px` / `375px`) | Thu nhỏ khung trình duyệt | Tự co giãn theo `@media` / Bootstrap Grid, không tràn ngang |
+| Accessibility & Hiệu năng | Duyệt bằng phím `Tab` | Có vòng `:focus-visible`, thuộc tính ARIA, `decoding="async"` và `prefers-reduced-motion` |
