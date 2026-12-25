@@ -32,3 +32,26 @@ ex28/
    cd cse122-2551271240
    ```
 2. Mở bằng **VS Code** kèm tiện ích **Live Server** (hoặc chạy `npm start`) để `<script type="module">` của Bootstrap 6 hoạt động đúng chuẩn.
+
+## Minh họa mã nguồn nổi bật
+
+```html
+<div id="trinh" class="carousel carousel-overlay slide rounded overflow-hidden shadow" data-bs-autoplay="true">
+  <div class="carousel-inner">...</div>
+  <div class="carousel-overlay-controls">...</div>
+</div>
+```
+
+## Hướng dẫn chạy (Usage)
+
+1. Mở thư mục bài tập bằng **VS Code** và chạy tệp `ex28/index.html` qua tiện ích **Live Server** (bắt buộc để `<script type="module">` của Bootstrap 6 hoạt động chuẩn, tránh lỗi CORS).
+2. Kiểm tra chuyển slide bằng nút Trước/Tiếp, các chấm chỉ mục và chuyển đổi 3 tab **Giới thiệu / Lịch trình / Chi phí**.
+
+## Kiểm thử (Test Cases)
+
+| Hạng mục | Điều kiện kiểm tra | Kết quả mong đợi |
+| :--- | :--- | :--- |
+| Carousel (`1280px`) | Mở qua Live Server | Slide cao `360px` tự chạy (`autoplay`), nút Trước/Tiếp và 3 chấm chỉ mục hoạt động chuẩn |
+| Nav Pills Tabs | Bấm lần lượt 3 tab `#t1`, `#t2`, `#t3` | Nội dung tab chuyển mượt, đúng `aria-selected` và trạng thái `.active` |
+| Responsive (`576px` / `375px`) | Thu nhỏ khung trình duyệt | Ảnh slide tự thu về `240px`, hộp chú thích co chữ gọn gàng, không tràn ngang |
+| Accessibility & Hiệu năng | Duyệt bằng phím `Tab` | Có vòng `:focus-visible`, `visually-hidden`, `decoding="async"` và `prefers-reduced-motion` |
