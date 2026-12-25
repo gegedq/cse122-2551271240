@@ -41,3 +41,9 @@
 .kpi-card .card-body {
   padding: 1.25rem;
 }
+
+.nav-link:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--focus-ring-color);
+  outline-offset: 2px;
+}
