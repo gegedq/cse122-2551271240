@@ -89,3 +89,19 @@ body {
 .o-anh:focus-within .lop-phu {
     padding-bottom: 16px;
 }
+
+@media (max-width: 768px) {
+    .luoi-anh {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .dau-trang h1 {
+        font-size: 22px;
+    }
+
+    .luoi-anh {
+        grid-template-columns: 1fr;
+    }
+}
