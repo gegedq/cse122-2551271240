@@ -38,3 +38,14 @@ summary:focus-visible {
         height: 200px;
     }
 }
+
+@media (prefers-reduced-motion: reduce) {
+    .card,
+    .accordion-icon {
+        transition: none;
+    }
+
+    .card:hover {
+        transform: none;
+    }
+}
