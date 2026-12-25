@@ -35,3 +35,29 @@ ex23/
    cd cse122-2551271240
    ```
 2. Yêu cầu trình duyệt hiện đại (Chrome, Edge, Firefox) và tiện ích **Live Server** (VS Code) hoặc chạy `npm start`.
+
+## Minh họa mã nguồn nổi bật
+
+```css
+.o-anh:hover img,
+.o-anh:focus-within img {
+    transform: scale(1.12);
+}
+
+.lop-phu {
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.75) 100%);
+}
+```
+
+## Hướng dẫn chạy (Usage)
+
+1. Mở trực tiếp tệp `ex23/index.html` trên trình duyệt web hoặc chạy qua tiện ích **Live Server** trong VS Code.
+2. Mở DevTools (`F12`) kiểm tra giao diện trên Desktop (`1280px`), Tablet (`768px`) và Mobile (`375px`).
+
+## Kiểm thử (Test Cases)
+
+| Hạng mục | Điều kiện kiểm tra | Kết quả mong đợi |
+| :--- | :--- | :--- |
+| Giao diện Desktop (`1280px`) | Mở qua Live Server | Lưới 3×2 ảnh cao `180px`, phóng to mượt `scale(1.12)` khi hover, 0 lỗi Console/Network |
+| Responsive (`768px` / `480px`) | Thu nhỏ khung trình duyệt | Tự co giãn theo `@media` (3 cột → 2 cột → 1 cột), không tràn ngang |
+| Accessibility & Hiệu năng | Duyệt bằng phím `Tab` | Có vòng `:focus-visible`, `loading="lazy"`, `decoding="async"` và `prefers-reduced-motion` |
