@@ -16,6 +16,15 @@ if (frmClb && ketQua && hoTenInput && maSvInput && lopSelect) {
             return;
         }
         fields.forEach((el) => el.removeAttribute("aria-invalid"));
+
+        const hoTen = hoTenInput.value.trim();
+        const maSv = maSvInput.value.trim();
+        const lop = lopSelect.value;
+        const kyNangEl = frmClb.querySelector('input[name="kn"]:checked');
+        const kyNang = kyNangEl ? kyNangEl.value : "HTML5 / CSS3";
+
+        ketQua.textContent = `Đăng ký thành công: ${hoTen} (${maSv} - ${lop}) | Kỹ năng: ${kyNang}`;
+        ketQua.classList.remove("d-none");
     });
 
     frmClb.addEventListener("reset", () => {
