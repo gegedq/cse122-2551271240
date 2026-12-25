@@ -32,3 +32,28 @@ ex27/
    cd cse122-2551271240
    ```
 2. Mở bằng **VS Code** kèm tiện ích **Live Server** (hoặc chạy `npm start`) để `<script type="module">` của Bootstrap 6 hoạt động đúng chuẩn.
+
+## Minh họa mã nguồn nổi bật
+
+```js
+md.addEventListener("show.bs.dialog", (event) => {
+    const btn = event.relatedTarget;
+    if (!btn) return;
+    mdTitle.textContent = btn.dataset.title || "Chi tiết điểm đến";
+    mdBody.textContent = btn.dataset.info || "";
+});
+```
+
+## Hướng dẫn chạy (Usage)
+
+1. Mở thư mục bài tập bằng **VS Code** và chạy tệp `ex27/index.html` qua tiện ích **Live Server** (bắt buộc để `<script type="module">` của Bootstrap 6 hoạt động chuẩn, tránh lỗi CORS).
+2. Bấm nút **Chi tiết** trên từng thẻ địa danh để mở hộp thoại `<dialog id="md">` và đóng mở các mục Accordion bên dưới.
+
+## Kiểm thử (Test Cases)
+
+| Hạng mục | Điều kiện kiểm tra | Kết quả mong đợi |
+| :--- | :--- | :--- |
+| Giao diện Desktop (`1280px`) | Mở qua Live Server | 3 thẻ ảnh cao `175px`, Accordion 2 mục hoạt động độc lập, 0 lỗi Console/Network |
+| Hộp thoại Dialog | Bấm "Chi tiết" từng địa danh | `#mdTitle` và `#mdBody` cập nhật chính xác dữ liệu từ `data-title` / `data-info` |
+| Responsive (`768px` / `375px`) | Thu nhỏ khung trình duyệt | Lưới thẻ tự co giãn theo Bootstrap Grid (`sm:col-6`, `lg:col-4`), không tràn ngang |
+| Accessibility & Hiệu năng | Duyệt bằng phím `Tab` | Có vòng `:focus-visible`, thuộc tính ARIA, `decoding="async"` và `prefers-reduced-motion` |
