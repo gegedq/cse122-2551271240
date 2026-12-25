@@ -168,3 +168,14 @@ body {
 .plan.hot .plan-btn:focus-visible {
     background-color: var(--primary-hover);
 }
+
+@media (max-width: 768px) {
+    .pricing-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .plan.hot,
+    .plan.hot:hover {
+        transform: none;
+    }
+}
