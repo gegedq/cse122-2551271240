@@ -28,3 +28,31 @@ ex30/
    cd cse122-2551271240
    ```
 2. Mở bằng **VS Code** kèm tiện ích **Live Server** (hoặc chạy `npm start`) để `<script type="module">` của Bootstrap 6 hoạt động đúng chuẩn.
+
+## Minh họa mã nguồn nổi bật
+
+```css
+.sidebar {
+  width: 230px;
+  flex-shrink: 0;
+}
+
+.progress {
+  height: 6px;
+  --bs-progress-height: 6px;
+}
+```
+
+## Hướng dẫn chạy (Usage)
+
+1. Mở thư mục bài tập bằng **VS Code** và chạy tệp `ex30/index.html` qua tiện ích **Live Server** (bắt buộc để `<script type="module">` của Bootstrap 6 hoạt động chuẩn, tránh lỗi CORS).
+2. Mở DevTools (`F12`) kiểm tra bố cục Sidebar + 4 thẻ KPI trên Desktop (`1280px`) và chuyển bố cục dọc trên Mobile (`< 768px`).
+
+## Kiểm thử (Test Cases)
+
+| Hạng mục | Điều kiện kiểm tra | Kết quả mong đợi |
+| :--- | :--- | :--- |
+| Giao diện Desktop (`1280px`) | Mở qua Live Server | Sidebar `230px`, 4 thẻ KPI (`128 / 96 / 32 / 7.8`), thanh tiến độ `6px` khớp đặc tả |
+| Tiến độ theo chương | Kiểm tra danh sách 4 chương | Hiển thị đủ 4 mốc `100%`, `85%`, `70%`, `50%` kèm thanh tiến độ và badge tương ứng |
+| Responsive (`767.98px` / `375px`) | Thu nhỏ khung trình duyệt | Sidebar chuyển rộng `100%`, lưới KPI tự xếp dọc theo Bootstrap Grid, không tràn ngang |
+| Accessibility | Duyệt bằng phím `Tab` | Có vòng `:focus-visible`, ARIA progressbar và `prefers-reduced-motion` |
