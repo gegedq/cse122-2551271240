@@ -55,3 +55,20 @@ ex28/
 | Nav Pills Tabs | Bấm lần lượt 3 tab `#t1`, `#t2`, `#t3` | Nội dung tab chuyển mượt, đúng `aria-selected` và trạng thái `.active` |
 | Responsive (`576px` / `375px`) | Thu nhỏ khung trình duyệt | Ảnh slide tự thu về `240px`, hộp chú thích co chữ gọn gàng, không tràn ngang |
 | Accessibility & Hiệu năng | Duyệt bằng phím `Tab` | Có vòng `:focus-visible`, `visually-hidden`, `decoding="async"` và `prefers-reduced-motion` |
+
+## Công nghệ sử dụng
+
+- HTML5 Semantic & ARIA (`role="tablist"`, `role="tabpanel"`)
+- Bootstrap 6.0.0-alpha.2 (ESM, Carousel Overlay, Nav Pills Tabs)
+- CSS3 (Custom Properties, Responsive `576px`, `prefers-reduced-motion`)
+
+## Demo trực tuyến (GitHub Pages)
+
+- Link xem trực tiếp: [https://gegedq.github.io/cse122-2551271240/ex28/](https://gegedq.github.io/cse122-2551271240/ex28/)
+
+## Tác giả (Author)
+
+- **Sinh viên**: Nguyễn Đình Vũ
+- **Mã sinh viên**: `2551271240`
+- **Môn học**: CSE122 — Phát triển ứng dụng Web cơ bản
+- **Repository**: [https://github.com/gegedq/cse122-2551271240](https://github.com/gegedq/cse122-2551271240)
