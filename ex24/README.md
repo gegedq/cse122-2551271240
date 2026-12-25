@@ -56,3 +56,19 @@ ex24/
 | Giao diện Desktop (`1280px`) | Mở qua Live Server | 3 thẻ gói đồng chiều cao, gói Pro nổi bật viền `#4f46e5` và nâng `-10px`, 0 lỗi Console |
 | Responsive (`768px` / `375px`) | Thu nhỏ khung trình duyệt | Tự xếp 1 cột gọn gàng theo `@media`, bỏ dịch chuyển nổi gói Pro, không tràn ngang |
 | Accessibility & Dark Mode | Duyệt phím `Tab` & bật Dark Mode | Có vòng `:focus-visible`, giữ đúng sắc nhấn `#4f46e5` và `prefers-reduced-motion` |
+
+## Công nghệ sử dụng
+
+- HTML5 (Semantic `article`, `header`, `button`)
+- CSS3 (CSS Variables, CSS Grid & Flexbox, Responsive `@media`, Dark Mode)
+
+## Demo trực tuyến (GitHub Pages)
+
+- Link xem trực tiếp: [https://gegedq.github.io/cse122-2551271240/ex24/](https://gegedq.github.io/cse122-2551271240/ex24/)
+
+## Tác giả (Author)
+
+- **Sinh viên**: Nguyễn Đình Vũ
+- **Mã sinh viên**: `2551271240`
+- **Môn học**: CSE122 — Phát triển ứng dụng Web cơ bản
+- **Repository**: [https://github.com/gegedq/cse122-2551271240](https://github.com/gegedq/cse122-2551271240)
