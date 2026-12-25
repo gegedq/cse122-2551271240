@@ -3,6 +3,10 @@
     --focus-ring-color: #0d6efd;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 .card-img-top {
     width: 100%;
     height: 180px;
