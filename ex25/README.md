@@ -32,3 +32,25 @@ ex25/
    cd cse122-2551271240
    ```
 2. Mở bằng **VS Code** kèm tiện ích **Live Server** (hoặc chạy `npm start`) để `<script type="module">` của Bootstrap 6 hoạt động đúng chuẩn.
+
+## Minh họa mã nguồn nổi bật
+
+```html
+<html lang="vi" data-bs-theme="light">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css">
+<script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"></script>
+```
+
+## Hướng dẫn chạy (Usage)
+
+1. Mở thư mục bài tập bằng **VS Code** và chạy tệp `ex25/index.html` qua tiện ích **Live Server** (bắt buộc để `<script type="module">` của Bootstrap 6 hoạt động chuẩn, tránh lỗi CORS).
+2. Mở DevTools (`F12`) kiểm tra giao diện trên Desktop (`1280px`), Tablet (`768px`) và Mobile (`375px`).
+
+## Kiểm thử (Test Cases)
+
+| Hạng mục | Điều kiện kiểm tra | Kết quả mong đợi |
+| :--- | :--- | :--- |
+| Giao diện Desktop (`1280px`) | Mở qua Live Server | Navbar, Hero Banner, lưới 3 thẻ địa danh cao `180px` khớp đặc tả, 0 lỗi Console/Network |
+| Điều hướng neo đích | Bấm "Xem thêm" từng thẻ | Cuộn mượt tới đúng `#vinh-ha-long`, `#thac-ban-gioc`, `#fansipan` kèm viền `.card:target` |
+| Responsive (`768px` / `375px`) | Thu nhỏ khung trình duyệt | Drawer Navbar hoạt động mượt, lưới thẻ tự co giãn theo Bootstrap Grid, không tràn ngang |
+| Accessibility & Hiệu năng | Duyệt bằng phím `Tab` | Có vòng `:focus-visible`, thuộc tính ARIA, `decoding="async"` và `prefers-reduced-motion` |
