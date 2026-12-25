@@ -59,3 +59,14 @@ button:focus-visible {
     padding: 1rem !important;
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .sidebar-link,
+  .kpi-card {
+    transition: none;
+  }
+
+  .kpi-card:hover {
+    transform: none;
+  }
+}
