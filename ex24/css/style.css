@@ -149,9 +149,22 @@ body {
     font-weight: 600;
     color: var(--primary);
     background-color: #eef2ff;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.plan-btn:hover,
+.plan-btn:focus-visible {
+    background-color: #e0e7ff;
+    outline: 2px solid var(--primary);
+    outline-offset: 2px;
 }
 
 .plan.hot .plan-btn {
     background-color: var(--primary);
     color: var(--surface);
+}
+
+.plan.hot .plan-btn:hover,
+.plan.hot .plan-btn:focus-visible {
+    background-color: var(--primary-hover);
 }
