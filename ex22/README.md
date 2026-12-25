@@ -64,3 +64,20 @@ body.toi {
 | Lưu trạng thái | Đổi sang Tối rồi nhấn `F5` | Trang giữ nguyên chế độ Tối từ `localStorage` |
 | Responsive (`720px` / `375px`) | Thu nhỏ khung trình duyệt | Lưới 3 thẻ tự chuyển về 1 cột gọn gàng, không tràn ngang |
 | Accessibility | Duyệt bằng phím `Tab` | Có viền `:focus-visible`, `role="switch"` và `prefers-reduced-motion` |
+
+## Công nghệ sử dụng
+
+- HTML5 Semantic & ARIA (`role="switch"`, `aria-checked`, `aria-live`)
+- CSS3 (CSS Variables `:root` / `body.toi`, CSS Grid, Responsive `@media`, `prefers-reduced-motion`)
+- JavaScript ES6+ (`localStorage`, `matchMedia`, null guard, nạp với `defer`)
+
+## Demo trực tuyến (GitHub Pages)
+
+- Link xem trực tiếp: [https://gegedq.github.io/cse122-2551271240/ex22/](https://gegedq.github.io/cse122-2551271240/ex22/)
+
+## Tác giả (Author)
+
+- **Sinh viên**: Nguyễn Đình Vũ
+- **Mã sinh viên**: `2551271240`
+- **Môn học**: CSE122 — Phát triển ứng dụng Web cơ bản
+- **Repository**: [https://github.com/gegedq/cse122-2551271240](https://github.com/gegedq/cse122-2551271240)
