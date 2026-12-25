@@ -26,3 +26,9 @@
     display: flex;
     flex-direction: column;
 }
+
+button:focus-visible,
+summary:focus-visible {
+    outline: 2px solid var(--focus-ring-color);
+    outline-offset: 2px;
+}
