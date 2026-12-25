@@ -61,3 +61,19 @@ ex23/
 | Giao diện Desktop (`1280px`) | Mở qua Live Server | Lưới 3×2 ảnh cao `180px`, phóng to mượt `scale(1.12)` khi hover, 0 lỗi Console/Network |
 | Responsive (`768px` / `480px`) | Thu nhỏ khung trình duyệt | Tự co giãn theo `@media` (3 cột → 2 cột → 1 cột), không tràn ngang |
 | Accessibility & Hiệu năng | Duyệt bằng phím `Tab` | Có vòng `:focus-visible`, `loading="lazy"`, `decoding="async"` và `prefers-reduced-motion` |
+
+## Công nghệ sử dụng
+
+- HTML5 (Semantic `figure`/`figcaption`, `loading="lazy"`, `decoding="async"`)
+- CSS3 (CSS Variables, CSS Grid, `transform: scale`, Responsive `@media`, Dark Mode)
+
+## Demo trực tuyến (GitHub Pages)
+
+- Link xem trực tiếp: [https://gegedq.github.io/cse122-2551271240/ex23/](https://gegedq.github.io/cse122-2551271240/ex23/)
+
+## Tác giả (Author)
+
+- **Sinh viên**: Nguyễn Đình Vũ
+- **Mã sinh viên**: `2551271240`
+- **Môn học**: CSE122 — Phát triển ứng dụng Web cơ bản
+- **Repository**: [https://github.com/gegedq/cse122-2551271240](https://github.com/gegedq/cse122-2551271240)
