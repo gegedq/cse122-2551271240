@@ -28,3 +28,31 @@ ex24/
    cd cse122-2551271240
    ```
 2. Yêu cầu trình duyệt hiện đại (Chrome, Edge, Firefox) và tiện ích **Live Server** (VS Code) hoặc chạy `npm start`.
+
+## Minh họa mã nguồn nổi bật
+
+```css
+.pricing-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.plan.hot {
+    border: 2px solid var(--primary);
+    transform: translateY(-10px);
+}
+```
+
+## Hướng dẫn chạy (Usage)
+
+1. Mở trực tiếp tệp `ex24/index.html` trên trình duyệt web hoặc chạy qua tiện ích **Live Server** trong VS Code.
+2. Mở DevTools (`F12`) kiểm tra giao diện trên Desktop (`1280px`), Tablet (`768px`) và Mobile (`375px`).
+
+## Kiểm thử (Test Cases)
+
+| Hạng mục | Điều kiện kiểm tra | Kết quả mong đợi |
+| :--- | :--- | :--- |
+| Giao diện Desktop (`1280px`) | Mở qua Live Server | 3 thẻ gói đồng chiều cao, gói Pro nổi bật viền `#4f46e5` và nâng `-10px`, 0 lỗi Console |
+| Responsive (`768px` / `375px`) | Thu nhỏ khung trình duyệt | Tự xếp 1 cột gọn gàng theo `@media`, bỏ dịch chuyển nổi gói Pro, không tràn ngang |
+| Accessibility & Dark Mode | Duyệt phím `Tab` & bật Dark Mode | Có vòng `:focus-visible`, giữ đúng sắc nhấn `#4f46e5` và `prefers-reduced-motion` |
