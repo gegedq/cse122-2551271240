@@ -57,3 +57,20 @@ md.addEventListener("show.bs.dialog", (event) => {
 | Hộp thoại Dialog | Bấm "Chi tiết" từng địa danh | `#mdTitle` và `#mdBody` cập nhật chính xác dữ liệu từ `data-title` / `data-info` |
 | Responsive (`768px` / `375px`) | Thu nhỏ khung trình duyệt | Lưới thẻ tự co giãn theo Bootstrap Grid (`sm:col-6`, `lg:col-4`), không tràn ngang |
 | Accessibility & Hiệu năng | Duyệt bằng phím `Tab` | Có vòng `:focus-visible`, thuộc tính ARIA, `decoding="async"` và `prefers-reduced-motion` |
+
+## Công nghệ sử dụng
+
+- HTML5 Native `<dialog>` & `<details>`
+- Bootstrap 6.0.0-alpha.2 (ESM, Cards, Dialog, Accordion)
+- CSS3 (Custom Properties, Hover, `:focus-visible`, Responsive, `prefers-reduced-motion`)
+
+## Demo trực tuyến (GitHub Pages)
+
+- Link xem trực tiếp: [https://gegedq.github.io/cse122-2551271240/ex27/](https://gegedq.github.io/cse122-2551271240/ex27/)
+
+## Tác giả (Author)
+
+- **Sinh viên**: Nguyễn Đình Vũ
+- **Mã sinh viên**: `2551271240`
+- **Môn học**: CSE122 — Phát triển ứng dụng Web cơ bản
+- **Repository**: [https://github.com/gegedq/cse122-2551271240](https://github.com/gegedq/cse122-2551271240)
