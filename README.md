@@ -1,6 +1,6 @@
 # CSE122 — Bài tập Thực hành Lập trình Web (`cse122-2551271240`)
 
-Kho lưu trữ các bài thực hành môn **Lập trình Web (CSE122)** — Trường Đại học Thủy lợi (TLU), xây dựng theo chuẩn **HTML5 ngữ nghĩa (Semantic HTML)**, **CSS3 hiện đại (Flexbox, CSS Grid, Custom Properties, Responsive `@media`)**, **JavaScript (ES6+)** và **Bootstrap 6**. Mỗi bài tập nằm trong một thư mục độc lập (`exNN/`) kèm tài liệu `README.md` chi tiết riêng.
+Kho lưu trữ trọn bộ **30/30 bài thực hành** môn **Lập trình Web (CSE122)** — Trường Đại học Thủy lợi (TLU), xây dựng theo chuẩn **HTML5 ngữ nghĩa (Semantic HTML)**, **CSS3 hiện đại (Flexbox, CSS Grid, Custom Properties, Responsive `@media`)**, **JavaScript (ES6+)** và **Bootstrap 6.0.0-alpha.2**. Mỗi bài tập nằm trong một thư mục độc lập (`exNN/`) kèm tài liệu `README.md` chi tiết riêng.
 
 ---
 
@@ -45,14 +45,30 @@ Kho lưu trữ các bài thực hành môn **Lập trình Web (CSE122)** — Tr�
 
 ---
 
-## Chương 3: CSS3 Hiện Đại — Bố Cục & Hiệu Ứng Nâng Cao (`ex18/` – `ex21/` — đang cập nhật)
+## Chương 3: CSS3 Hiện Đại — Bố Cục & Hiệu Ứng Nâng Cao (`ex18/` – `ex24/`)
 
 | Bài | Mã nguồn | Tài liệu | Tên bài tập | Kỹ thuật chính |
 | :-: | :--- | :--- | :--- | :--- |
 | **18** | [`ex18/`](ex18/index.html) | [README](ex18/README.md) | Bài viết “Bông điên điển” & Danh sách ẩm thực 2 cột | CSS Grid `2fr 1fr`, Drop Cap `::first-letter`, `columns: 2`, `icon_list_c.gif` |
 | **19** | [`ex19/`](ex19/index.html) | [README](ex19/README.md) | Trang địa danh “Mũi Né – Huyền bí và quyến rũ” | CSS Grid `300px 1fr`, `text-shadow` đa lớp, viền nét đứt, dark mode |
 | **20** | [`ex20/`](ex20/index.html) | [README](ex20/README.md) | Phòng thí nghiệm hiệu ứng ảnh với CSS3 & SVG Filter | 13 bộ lọc CSS3/SVG (`#song`), `aria-pressed`, `aria-live`, phím mũi tên |
-| **21** | [`ex21/`](ex21/index.html) | [README](ex21/README.md) | Bố cục cổng thông tin 4 vùng với CSS Grid Areas | `grid-template-areas`, `aria-current`, `clip-path: inset(50%)`, responsive |
+| **21** | [`ex21/`](ex21/index.html) | [README](ex21/README.md) | Bố cục cổng thông tin 4 vùng với CSS Grid Areas | `grid-template-areas`, `aria-current`, responsive, dark mode |
+| **22** | [`ex22/`](ex22/index.html) | [README](ex22/README.md) | Chuyển đổi giao diện Sáng / Tối với CSS Variables & JS | `:root` / `body.toi`, `role="switch"`, `localStorage`, `matchMedia`, Grid 3 cột |
+| **23** | [`ex23/`](ex23/index.html) | [README](ex23/README.md) | Thư viện ảnh nghệ thuật với hiệu ứng Hover Zoom | CSS Grid `3→2→1` cột, `scale(1.12)`, lớp phủ `rgba(0,0,0,0.75)`, dark mode |
+| **24** | [`ex24/`](ex24/index.html) | [README](ex24/README.md) | Bảng giá dịch vụ 3 gói chuyên nghiệp (Pricing Table) | Grid 3 cột đồng chiều cao, `.plan.hot` (`#4f46e5`, `-10px`), `<button>`, dark mode |
+
+---
+
+## Chương 4: Bootstrap 6 — Giao Diện Hiện Đại & Responsive (`ex25/` – `ex30/`)
+
+| Bài | Mã nguồn | Tài liệu | Tên bài tập | Kỹ thuật chính |
+| :-: | :--- | :--- | :--- | :--- |
+| **25** | [`ex25/`](ex25/index.html) | [README](ex25/README.md) | Trang du lịch CSE.TLU Travel với Bootstrap 6 | Bootstrap 6 ESM, Navbar Drawer, Hero Banner, lưới 3 địa danh `180px`, `.card:target` |
+| **26** | [`ex26/`](ex26/index.html) | [README](ex26/README.md) | Biểu mẫu Đăng ký Câu lạc bộ Lập trình Web | `.club-card` (`720px`), `.d-flex.flex-wrap`, `checkValidity`, null guard, `aria-invalid` |
+| **27** | [`ex27/`](ex27/index.html) | [README](ex27/README.md) | Trang Danh lam thắng cảnh (Card, Dialog & Accordion) | Lưới thẻ `175px`, `<dialog id="md">` (`show.bs.dialog`), `<details name="ac">` |
+| **28** | [`ex28/`](ex28/index.html) | [README](ex28/README.md) | Trình chiếu ảnh Carousel & Nav Pills Tabs | `.container` (`900px`), Carousel Overlay `360px`/`240px`, Nav Pills `#t1`–`#t3` |
+| **29** | [`ex29/`](ex29/index.html) | [README](ex29/README.md) | Bảng dữ liệu sinh viên & Phân trang | `.table-responsive` (`640px`), `data-bs-theme="dark"`, badges `theme-*`, phân trang JS |
+| **30** | [`ex30/`](ex30/index.html) | [README](ex30/README.md) | Bảng điều khiển quản trị Admin Dashboard | Sidebar `230px`, 4 thẻ KPI (`128/96/32/7.8`), thanh tiến độ `6px`, responsive `< 768px` |
 
 ---
 
@@ -63,13 +79,13 @@ cse122-2551271240/
 ├── .editorconfig       # Chuẩn hóa định dạng mã nguồn (UTF-8, indent)
 ├── .gitignore          # Loại trừ tệp tạm & thư mục hệ thống
 ├── package.json        # Cấu hình lệnh chạy chuẩn dự án (npm start)
-├── README.md           # Tài liệu tổng quan môn học & mục lục các bài tập
+├── README.md           # Tài liệu tổng quan môn học & mục lục 30/30 bài tập
 └── exNN/
-    ├── README.md       # Tài liệu mô tả, đặc tả, bảng kiểm thử & link demo từng bài
+    ├── README.md       # Tài liệu mô tả, cài đặt, đặc tả, kiểm thử & link demo từng bài
     ├── index.html      # Tài liệu HTML5 ngữ nghĩa, SEO meta & favicon SVG
     ├── css/style.css   # Biến :root, Flexbox/Grid, Responsive & Accessibility
-    ├── js/script.js    # Xử lý tương tác JavaScript (với bài có JS, nạp với defer)
-    └── images/         # Tài nguyên hình ảnh tối ưu kích thước (với bài có ảnh)
+    ├── js/script.js    # Xử lý tương tác JavaScript (tùy bài có JS, nạp với defer)
+    └── images/         # Tài nguyên hình ảnh tối ưu kích thước (tùy bài có ảnh)
 ```
 
 ---
