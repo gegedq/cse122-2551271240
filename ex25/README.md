@@ -54,3 +54,20 @@ ex25/
 | Điều hướng neo đích | Bấm "Xem thêm" từng thẻ | Cuộn mượt tới đúng `#vinh-ha-long`, `#thac-ban-gioc`, `#fansipan` kèm viền `.card:target` |
 | Responsive (`768px` / `375px`) | Thu nhỏ khung trình duyệt | Drawer Navbar hoạt động mượt, lưới thẻ tự co giãn theo Bootstrap Grid, không tràn ngang |
 | Accessibility & Hiệu năng | Duyệt bằng phím `Tab` | Có vòng `:focus-visible`, thuộc tính ARIA, `decoding="async"` và `prefers-reduced-motion` |
+
+## Công nghệ sử dụng
+
+- HTML5 Semantic & ARIA
+- Bootstrap 6.0.0-alpha.2 (ESM, Navbar Drawer, Grid, Cards)
+- CSS3 (Custom Properties, `.card:target`, Responsive, `prefers-reduced-motion`)
+
+## Demo trực tuyến (GitHub Pages)
+
+- Link xem trực tiếp: [https://gegedq.github.io/cse122-2551271240/ex25/](https://gegedq.github.io/cse122-2551271240/ex25/)
+
+## Tác giả (Author)
+
+- **Sinh viên**: Nguyễn Đình Vũ
+- **Mã sinh viên**: `2551271240`
+- **Môn học**: CSE122 — Phát triển ứng dụng Web cơ bản
+- **Repository**: [https://github.com/gegedq/cse122-2551271240](https://github.com/gegedq/cse122-2551271240)
