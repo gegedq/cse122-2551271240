@@ -13,6 +13,8 @@
 .progress {
   height: 6px;
   --bs-progress-height: 6px;
+  border-radius: 999px;
+  overflow: hidden;
 }
 
 .sidebar-link {
