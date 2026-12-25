@@ -22,12 +22,12 @@ body {
     font-family: "Segoe UI", Arial, Helvetica, sans-serif;
     display: flex;
     justify-content: center;
-    align-items: center;
 }
 
 .pricing-wrapper {
     width: 100%;
     max-width: 980px;
+    margin: auto 0;
 }
 
 .pricing-header {
@@ -177,5 +177,48 @@ body {
     .plan.hot,
     .plan.hot:hover {
         transform: none;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        color-scheme: dark;
+        --page-bg: #0f172a;
+        --surface: #1e293b;
+        --border-soft: #334155;
+        --text-heading: #f8fafc;
+        --text-body: #e2e8f0;
+        --text-muted: #94a3b8;
+    }
+
+    .plan-badge {
+        background-color: #334155;
+    }
+
+    .plan.hot .plan-badge {
+        background-color: #312e81;
+    }
+
+    .plan-features li {
+        border-bottom-color: #334155;
+    }
+
+    .plan-btn {
+        background-color: #312e81;
+        color: #e0e7ff;
+    }
+
+    .plan.hot .plan-btn {
+        color: #ffffff;
     }
 }
