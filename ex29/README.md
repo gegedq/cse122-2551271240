@@ -52,3 +52,20 @@ ex29/
 | Phân trang tương tác | Bấm trang `1`, `2`, `3`, `Trước`, `Sau` | Cập nhật đúng `.active`, `aria-current="page"` và trạng thái `.disabled` ở biên |
 | Responsive (`576px` / `375px`) | Thu nhỏ khung trình duyệt | Bảng giữ `min-width: 640px` và cuộn ngang mượt trong `.table-responsive` |
 | Accessibility | Duyệt bằng phím `Tab` | Có `<caption class="visually-hidden">`, `scope="col"`, `:focus-visible` và `prefers-reduced-motion` |
+
+## Công nghệ sử dụng
+
+- HTML5 Table Accessibility (`caption`, `scope="col"`)
+- Bootstrap 6.0.0-alpha.2 (ESM, Tables, Badges `theme-*`, Pagination)
+- JavaScript ES Module (Interactive Pagination)
+
+## Demo trực tuyến (GitHub Pages)
+
+- Link xem trực tiếp: [https://gegedq.github.io/cse122-2551271240/ex29/](https://gegedq.github.io/cse122-2551271240/ex29/)
+
+## Tác giả (Author)
+
+- **Sinh viên**: Nguyễn Đình Vũ
+- **Mã sinh viên**: `2551271240`
+- **Môn học**: CSE122 — Phát triển ứng dụng Web cơ bản
+- **Repository**: [https://github.com/gegedq/cse122-2551271240](https://github.com/gegedq/cse122-2551271240)
