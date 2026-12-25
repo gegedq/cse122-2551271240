@@ -28,3 +28,27 @@ ex29/
    cd cse122-2551271240
    ```
 2. Mở bằng **VS Code** kèm tiện ích **Live Server** (hoặc chạy `npm start`) để `<script type="module">` của Bootstrap 6 hoạt động đúng chuẩn.
+
+## Minh họa mã nguồn nổi bật
+
+```html
+<div class="table-responsive">
+  <table class="table table-striped table-hover align-middle">
+    <thead data-bs-theme="dark">...</thead>
+  </table>
+</div>
+```
+
+## Hướng dẫn chạy (Usage)
+
+1. Mở thư mục bài tập bằng **VS Code** và chạy tệp `ex29/index.html` qua tiện ích **Live Server** (bắt buộc để `<script type="module">` của Bootstrap 6 hoạt động chuẩn, tránh lỗi CORS).
+2. Bấm các nút phân trang **Trước / 1 / 2 / 3 / Sau** và thu nhỏ màn hình xuống `375px` để kiểm tra cuộn ngang `.table-responsive`.
+
+## Kiểm thử (Test Cases)
+
+| Hạng mục | Điều kiện kiểm tra | Kết quả mong đợi |
+| :--- | :--- | :--- |
+| Bảng điểm (`1280px`) | Mở qua Live Server | Đầu bảng nền tối, đủ 5 dòng sinh viên và badge `Đạt` / `Thi lại`, 0 lỗi Console |
+| Phân trang tương tác | Bấm trang `1`, `2`, `3`, `Trước`, `Sau` | Cập nhật đúng `.active`, `aria-current="page"` và trạng thái `.disabled` ở biên |
+| Responsive (`576px` / `375px`) | Thu nhỏ khung trình duyệt | Bảng giữ `min-width: 640px` và cuộn ngang mượt trong `.table-responsive` |
+| Accessibility | Duyệt bằng phím `Tab` | Có `<caption class="visually-hidden">`, `scope="col"`, `:focus-visible` và `prefers-reduced-motion` |
