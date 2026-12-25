@@ -17,6 +17,7 @@
 .carousel-caption-box {
   width: max-content;
   max-width: calc(100% - 2rem);
+  backdrop-filter: blur(2px);
 }
 
 .carousel-overlay-controls button {
