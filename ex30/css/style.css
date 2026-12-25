@@ -49,3 +49,13 @@ button:focus-visible {
   outline: 2px solid var(--focus-ring-color);
   outline-offset: 2px;
 }
+
+@media (max-width: 767.98px) {
+  .sidebar {
+    width: 100%;
+  }
+
+  main.col {
+    padding: 1rem !important;
+  }
+}
