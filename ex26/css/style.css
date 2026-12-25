@@ -30,3 +30,11 @@
 .club-card .btn:hover {
     transform: translateY(-1px);
 }
+
+.form-control:focus-visible,
+.radio:focus-visible,
+.check:focus-visible,
+button:focus-visible {
+    outline: 2px solid var(--focus-ring-color);
+    outline-offset: 2px;
+}
